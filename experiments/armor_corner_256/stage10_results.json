@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-18",
+  "stage": 10,
+  "n_instances": 1039,
+  "candidate_hit": 1004,
+  "candidate_recall": 0.9663137632338787,
+  "stage6_128_baseline": {
+    "candidate_hit": 739,
+    "final_success_pck5_n": 47,
+    "final_success_pck5_rate_total": 0.04523580365736285,
+    "final_success_pck10_n": 261,
+    "final_success_pck10_rate_total": 0.25120307988450435,
+    "corner_mean": 13.074530158743748,
+    "corner_pck5_on_hit": 0.07713125845737483
+  },
+  "old_corner_256": {
+    "corner_mean": 10.427461624145508,
+    "corner_pck5_on_hit": 0.21613545816733068,
+    "final_success_pck5_n": 187,
+    "final_success_pck5_rate_total": 0.17998075072184794,
+    "final_success_pck10_n": 511,
+    "final_success_pck10_rate_total": 0.4918190567853705
+  },
+  "finetuned_corner_256": {
+    "corner_mean": 9.319160461425781,
+    "corner_pck5_on_hit": 0.23207171314741035,
+    "final_success_pck5_n": 196,
+    "final_success_pck5_rate_total": 0.18864292589027912,
+    "final_success_pck10_n": 544,
+    "final_success_pck10_rate_total": 0.5235803657362849
+  },
+  "delta_finetune_vs_old": {
+    "final_success_pck5_n": 9,
+    "final_success_pck5_pp": 0.8662175168431183,
+    "final_success_pck10_n": 33,
+    "final_success_pck10_pp": 3.1761308950914344
+  },
+  "training": {
+    "epochs": 6,
+    "best_epoch": 1,
+    "best_candidate_mean": 9.319160461425781,
+    "elapsed_s": 1864.8
+  },
+  "model_profile": {
+    "params": 791848,
+    "gflops": 0.5002,
+    "size_mb": 3.183,
+    "gpu_ms": 0.376,
+    "cpu8_ms": 1.268,
+    "note": "CornerNet architecture unchanged by fine-tune"
+  }
+}

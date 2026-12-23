@@ -1,0 +1,27 @@
+{
+  "history": [
+    {
+      "n": 1039,
+      "mean_corner_err_crop_px": 115.43789004637027,
+      "median_err_crop_px": 115.64493560791016,
+      "mean_corner_err_orig_px": 63.86726352573839,
+      "median_err_orig_px": 43.16835646799882,
+      "pck_2px_orig": 0.0,
+      "pck_5px_orig": 0.0,
+      "pck_10px_orig": 0.0,
+      "pck5_crop_px": 0.0,
+      "pck10_crop_px": 0.0,
+      "ep": 1,
+      "loss": 8.997997879981995
+    }
+  ],
+  "best": 115.43789004637027,
+  "elapsed_s": 9.8,
+  "args": {
+    "epochs": 1,
+    "batch": 64,
+    "lr": 0.001,
+    "out": "experiments/armor_corner_heatmap_smoke",
+    "limit": 512
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "history": [
+    {
+      "ep": 2,
+      "loss": 0.05703473463654518,
+      "mean_corner_err_crop_px": 8.479905128479004,
+      "median": 7.3017683029174805,
+      "pck5_crop_px": 0.05078125,
+      "pck10_crop_px": 0.759765625,
+      "n": 512
+    }
+  ],
+  "best": 8.479905128479004,
+  "elapsed_s": 2.7,
+  "args": {
+    "epochs": 2,
+    "batch": 64,
+    "lr": 0.001,
+    "limit": 512,
+    "out": "experiments/armor_corner_smoke",
+    "resume": ""
+  }
+}

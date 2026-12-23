@@ -1,0 +1,22 @@
+{
+  "model": "armor_proposal_model.py ProposalNet",
+  "params": 444451,
+  "elapsed_s": 150.5,
+  "best_epoch": 12,
+  "best": {
+    "recall@1": 0.44177093358999037,
+    "recall@5": 0.6920115495668913,
+    "recall@20": 0.7112608277189605,
+    "recall@50": 0.7151106833493744,
+    "recall@100": 0.7295476419634264,
+    "n": 1039,
+    "ep": 12,
+    "loss": 0.01191212457850716
+  },
+  "baseline_color_prior_topk": {
+    "20": 0.4264,
+    "50": 0.5871,
+    "100": 0.7305
+  },
+  "note": "learned proposal vs color prior: top20 0.4264->0.7113, top50 0.5871->0.7151, top100 0.7305->0.7295; ceiling ~72.9%"
+}

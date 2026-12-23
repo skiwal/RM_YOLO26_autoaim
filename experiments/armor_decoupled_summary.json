@@ -1,0 +1,127 @@
+{
+  "stage": "armor_v2_decoupled",
+  "files": {
+    "color_prior": "experiments/color_prior_results.json",
+    "pipeline": "experiments/armor_pipeline_results.json",
+    "benchmark": "experiments/armor_decoupled_benchmark.json"
+  },
+  "color_prior": {
+    "split": "val",
+    "images": 607,
+    "instances": 1039,
+    "pixel_band_coverage": {
+      "definition": "fraction of GT light-bar-banded pixels with colour energy >=15 on validation images",
+      "mean": 0.3428,
+      "median": 0.3279,
+      "p10": 0.1339,
+      "object_frac_gt_2pct": 0.999
+    },
+    "per_colour_mean_coverage": {
+      "B": 0.3255,
+      "R": 0.3778,
+      "N": 0.4574,
+      "P": null
+    },
+    "mask_area_frac_mean": 0.2809,
+    "topk_peak_recall": {
+      "20": 0.4264,
+      "50": 0.5871,
+      "100": 0.7305
+    },
+    "notes": "Parameter-free colour score is only a soft prior: pixel-level recall is high but top-K peaks include arena clutter, so a learned corner model is still needed for precise localisation."
+  },
+  "pipeline": {
+    "corner_model": {
+      "n": 1039,
+      "mean_corner_err_crop_px": 5.947942534126377,
+      "median_err_crop_px": 4.824286460876465,
+      "mean_corner_err_orig_px": 3.292619694355637,
+      "median_err_orig_px": 1.8218155881127984,
+      "pck_2px_orig": 0.5312800769971127,
+      "pck_5px_orig": 0.8103946102021174,
+      "pck_10px_orig": 0.9374398460057748,
+      "pck5_crop_px": 0.5139557266602502,
+      "pck10_crop_px": 0.8421559191530318
+    },
+    "classifier_with_gt_corners": {
+      "faction_top1": 0.9913378248315688,
+      "type_top1": 0.9759384023099134,
+      "joint_top1": 0.9682386910490857,
+      "faction_per_class": {
+        "0": 0.9972,
+        "1": 0.9932,
+        "2": 0.7619
+      }
+    },
+    "classifier_with_predicted_corners": {
+      "faction_top1": 0.9903753609239654,
+      "type_top1": 0.9153031761308951,
+      "joint_top1": 0.9085659287776708,
+      "n": 1039
+    },
+    "notes": "Range is the GT box (= oracle candidate range); the colour prior stage is measured separately (color_prior_results.json)."
+  },
+  "benchmark": {
+    "corner_model": {
+      "params": 791848,
+      "state_tensors": 793197,
+      "flops": 500238336,
+      "gflops": 0.5002,
+      "size_mb": 3.183,
+      "gpu_latency_ms": {
+        "mean_ms": 0.376,
+        "median_ms": 0.376,
+        "p95_ms": 0.377,
+        "fps": 2662.07
+      },
+      "cpu_latency_ms": {
+        "1": {
+          "mean_ms": 4.754,
+          "median_ms": 4.743,
+          "p95_ms": 4.82,
+          "fps": 210.35
+        },
+        "8": {
+          "mean_ms": 1.268,
+          "median_ms": 1.264,
+          "p95_ms": 1.282,
+          "fps": 788.49
+        }
+      },
+      "best_epoch": 20
+    },
+    "classifier": {
+      "params": 792364,
+      "state_tensors": 793713,
+      "flops": 187632640,
+      "gflops": 0.1876,
+      "size_mb": 3.185,
+      "gpu_latency_ms": {
+        "mean_ms": 0.378,
+        "median_ms": 0.378,
+        "p95_ms": 0.379,
+        "fps": 2645.4
+      },
+      "cpu_latency_ms": {
+        "1": {
+          "mean_ms": 1.573,
+          "median_ms": 1.573,
+          "p95_ms": 1.579,
+          "fps": 635.68
+        },
+        "8": {
+          "mean_ms": 0.505,
+          "median_ms": 0.505,
+          "p95_ms": 0.509,
+          "fps": 1980.65
+        }
+      },
+      "best_epoch": 18
+    },
+    "total": {
+      "params": 1584212,
+      "gflops": 0.6878,
+      "gpu_latency_sum_ms": 0.754
+    }
+  }
+}

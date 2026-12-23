@@ -1,0 +1,25 @@
+{
+  "history": [
+    {
+      "recall@1": 0.0,
+      "recall@5": 0.0,
+      "recall@20": 0.08854667949951876,
+      "recall@50": 0.17901828681424448,
+      "recall@100": 0.22136669874879691,
+      "n": 1039,
+      "ep": 1,
+      "loss": 2.518781393766403
+    }
+  ],
+  "best_recall20": 0.08854667949951876,
+  "elapsed_s": 6.3,
+  "args": {
+    "build_cache": false,
+    "epochs": 1,
+    "batch": 64,
+    "lr": 0.001,
+    "limit": 512,
+    "no_color": false,
+    "out": "experiments/armor_proposal_smoke128"
+  }
+}

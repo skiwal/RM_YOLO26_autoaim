@@ -1,0 +1,17 @@
+{
+  "exp_id": "p_w50",
+  "type": "width_pruning",
+  "width_factor": 0.5,
+  "scale_n": [
+    0.5,
+    0.125,
+    1024
+  ],
+  "elapsed_sec": 3134.8,
+  "map50": 0.6768410251930324,
+  "map50_95": 0.4951139138412906,
+  "pose_map50": 0.6782658586536188,
+  "pose_map50_95": 0.661129500398012,
+  "best_pt": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/p_w50/weights/best.pt",
+  "last_pt": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/p_w50/weights/last.pt"
+}

@@ -1,0 +1,44 @@
+{
+  "args": {
+    "epochs": 1,
+    "batch": 128,
+    "lr": 0.0003,
+    "p_jitter": 0.8,
+    "limit": 512,
+    "workers": 2,
+    "init": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/armor_corner/best.pt",
+    "out": "experiments/armor_corner_robust/smoke"
+  },
+  "baseline_candidate": {
+    "n": 739,
+    "mean_corner_err_orig_px": 13.074531627378672,
+    "median_err_orig_px": 10.478025454090922,
+    "pck_2px_orig": 0.0,
+    "pck_5px_orig": 0.07713125845737483,
+    "pck_10px_orig": 0.4546684709066306
+  },
+  "baseline_oracle": {
+    "mean_corner_err_crop_px": 5.94794225692749,
+    "median": 4.824286460876465,
+    "pck5_crop_px": 0.5139557266602502,
+    "pck10_crop_px": 0.8421559191530318,
+    "n": 1039
+  },
+  "best_candidate_mean": 12.350295651404826,
+  "history": [
+    {
+      "ep": 1,
+      "loss": 0.08442705310881138,
+      "n": 739,
+      "mean_corner_err_orig_px": 12.350295651404826,
+      "median_err_orig_px": 10.214973080490308,
+      "pck_2px_orig": 0.0013531799729364006,
+      "pck_5px_orig": 0.07171853856562922,
+      "pck_10px_orig": 0.4844384303112314,
+      "oracle_mean": 7.606713771820068,
+      "oracle_pck5": 0.23387872954764197,
+      "elapsed_s": 10.1
+    }
+  ],
+  "elapsed_s": 10.1
+}

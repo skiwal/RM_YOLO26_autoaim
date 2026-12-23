@@ -1,0 +1,9 @@
+{
+  "elapsed_sec": 4269.4,
+  "map50": 0.7972601707286371,
+  "map50_95": 0.664680667835457,
+  "pose_map50": 0.7976819690569805,
+  "pose_map50_95": 0.7922846395002338,
+  "best_pt": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/b01_yolo26n_pose_baseline/weights/best.pt",
+  "last_pt": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/b01_yolo26n_pose_baseline/weights/last.pt"
+}

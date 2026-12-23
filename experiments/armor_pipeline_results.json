@@ -1,0 +1,31 @@
+{
+  "corner_model": {
+    "n": 1039,
+    "mean_corner_err_crop_px": 5.947942534126377,
+    "median_err_crop_px": 4.824286460876465,
+    "mean_corner_err_orig_px": 3.292619694355637,
+    "median_err_orig_px": 1.8218155881127984,
+    "pck_2px_orig": 0.5312800769971127,
+    "pck_5px_orig": 0.8103946102021174,
+    "pck_10px_orig": 0.9374398460057748,
+    "pck5_crop_px": 0.5139557266602502,
+    "pck10_crop_px": 0.8421559191530318
+  },
+  "classifier_with_gt_corners": {
+    "faction_top1": 0.9913378248315688,
+    "type_top1": 0.9759384023099134,
+    "joint_top1": 0.9682386910490857,
+    "faction_per_class": {
+      "0": 0.9972,
+      "1": 0.9932,
+      "2": 0.7619
+    }
+  },
+  "classifier_with_predicted_corners": {
+    "faction_top1": 0.9903753609239654,
+    "type_top1": 0.9153031761308951,
+    "joint_top1": 0.9085659287776708,
+    "n": 1039
+  },
+  "notes": "Range is the GT box (= oracle candidate range); the colour prior stage is measured separately (color_prior_results.json)."
+}

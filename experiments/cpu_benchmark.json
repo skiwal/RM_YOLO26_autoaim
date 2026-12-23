@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-12-17 11:53:25",
+  "model": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/b01_yolo26n_pose_baseline/weights/best.pt",
+  "imgsz": 640,
+  "cpu_count": 14,
+  "platform": "",
+  "iterations": 60,
+  "warmup": 10,
+  "pytorch_cpu_forward": {
+    "1": {
+      "mean_ms": 81.575,
+      "median_ms": 81.6,
+      "p95_ms": 82.481,
+      "fps": 12.26
+    },
+    "2": {
+      "mean_ms": 50.139,
+      "median_ms": 50.1,
+      "p95_ms": 50.428,
+      "fps": 19.94
+    },
+    "4": {
+      "mean_ms": 32.726,
+      "median_ms": 32.787,
+      "p95_ms": 33.349,
+      "fps": 30.56
+    },
+    "8": {
+      "mean_ms": 26.56,
+      "median_ms": 26.558,
+      "p95_ms": 26.773,
+      "fps": 37.65
+    },
+    "14": {
+      "mean_ms": 25.725,
+      "median_ms": 23.871,
+      "p95_ms": 27.039,
+      "fps": 38.87
+    }
+  },
+  "pytorch_cpu_predict_e2e": {
+    "mean_ms": 19.977,
+    "median_ms": 19.997,
+    "p95_ms": 20.162,
+    "fps": 50.06
+  },
+  "onnxruntime_cpu_forward": {
+    "1": {
+      "mean_ms": 50.138,
+      "median_ms": 50.072,
+      "p95_ms": 50.569,
+      "fps": 19.95
+    },
+    "2": {
+      "mean_ms": 25.149,
+      "median_ms": 25.127,
+      "p95_ms": 25.352,
+      "fps": 39.76
+    },
+    "4": {
+      "mean_ms": 15.64,
+      "median_ms": 15.636,
+      "p95_ms": 15.707,
+      "fps": 63.94
+    },
+    "8": {
+      "mean_ms": 10.79,
+      "median_ms": 10.74,
+      "p95_ms": 10.898,
+      "fps": 92.68
+    },
+    "14": {
+      "mean_ms": 13.203,
+      "median_ms": 13.032,
+      "p95_ms": 17.512,
+      "fps": 75.74
+    }
+  },
+  "openvino_cpu": "unavailable: No module named 'openvino'",
+  "pytorch_cpu_forward_fused_threads8": {
+    "mean_ms": 23.341,
+    "median_ms": 23.348,
+    "fps": 42.84,
+    "note": "Conv+BN fused, 5.6 GFLOPs, torch.inference_mode"
+  }
+}

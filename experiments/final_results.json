@@ -1,0 +1,56 @@
+[
+  {
+    "exp_id": "b01_yolo26n_pose_baseline",
+    "type": "baseline",
+    "width_factor": null,
+    "size_mb": 5.893,
+    "layers": 129,
+    "params_fused": 2453784,
+    "gflops_fused": 5.6,
+    "gpu_latency_ms": {
+      "mean_ms": 2.833,
+      "median_ms": 2.684,
+      "p95_ms": 3.565
+    },
+    "map50": 0.7972601707286371,
+    "map50_95": 0.664680667835457,
+    "pose_map50": 0.7976819690569805,
+    "pose_map50_95": 0.7922846395002338
+  },
+  {
+    "exp_id": "p_w75",
+    "type": "width_pruning",
+    "width_factor": 0.75,
+    "size_mb": 3.693,
+    "layers": 129,
+    "params_fused": 1416310,
+    "gflops_fused": 3.4,
+    "gpu_latency_ms": {
+      "mean_ms": 2.336,
+      "median_ms": 2.335,
+      "p95_ms": 2.339
+    },
+    "map50": 0.8268938811221295,
+    "map50_95": 0.6115151066937181,
+    "pose_map50": 0.8283634516335079,
+    "pose_map50_95": 0.8067933303836379
+  },
+  {
+    "exp_id": "p_w50",
+    "type": "width_pruning",
+    "width_factor": 0.5,
+    "size_mb": 2.096,
+    "layers": 129,
+    "params_fused": 664964,
+    "gflops_fused": 1.6,
+    "gpu_latency_ms": {
+      "mean_ms": 2.207,
+      "median_ms": 2.203,
+      "p95_ms": 2.249
+    },
+    "map50": 0.6768410251930324,
+    "map50_95": 0.4951139138412906,
+    "pose_map50": 0.6782658586536188,
+    "pose_map50_95": 0.661129500398012
+  }
+]

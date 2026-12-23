@@ -1,0 +1,31 @@
+{
+  "corner": "experiments/armor_corner_256/corner_256_ft1/best.pt",
+  "n_instances": 1039,
+  "candidate_hit": 1004,
+  "candidate_recall": 0.9663137632338787,
+  "corner_metrics_on_hit": {
+    "n": 1004,
+    "mean_corner_err_orig_px": 9.319160461425781,
+    "median_err_orig_px": 6.986398220062256,
+    "pck_2px_orig": 0.010956175298804782,
+    "pck_5px_orig": 0.23207171314741035,
+    "pck_10px_orig": 0.7131474103585658
+  },
+  "classifier_metrics_on_all_hit": {
+    "joint_top1": 0.7231075697211156,
+    "n": 1004
+  },
+  "classifier_metrics_on_corner_pck5": {
+    "joint_top1": 0.8412017167381974
+  },
+  "funnel": {
+    "stage1_candidate_hit": 1004,
+    "stage2_corner_pck5": 233,
+    "stage3_correct": 196,
+    "final_success_pck5_n": 196,
+    "final_success_pck5_rate": 0.1952191235059761,
+    "final_success_pck10_n": 544,
+    "final_success_pck10_rate": 0.5418326693227091
+  },
+  "elapsed_s": 31.2
+}

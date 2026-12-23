@@ -1,0 +1,53 @@
+{
+  "proposal": {
+    "params": 444451,
+    "flops": 376504320,
+    "gflops": 0.3765,
+    "size_mb": 1.806,
+    "gpu_latency_ms": {
+      "mean_ms": 0.472,
+      "median_ms": 0.47,
+      "p95_ms": 0.481
+    },
+    "cpu8_latency_ms": {
+      "mean_ms": 1.222,
+      "median_ms": 1.22,
+      "p95_ms": 1.244
+    },
+    "best_epoch": 12
+  },
+  "corner_heatmap": {
+    "params": 1307684,
+    "flops": 3404464128,
+    "gflops": 3.4045,
+    "size_mb": 5.264,
+    "gpu_latency_ms": {
+      "mean_ms": 0.825,
+      "median_ms": 0.825,
+      "p95_ms": 0.826
+    },
+    "cpu8_latency_ms": {
+      "mean_ms": 5.643,
+      "median_ms": 5.643,
+      "p95_ms": 5.656
+    },
+    "best_epoch": 2
+  },
+  "corner_refine": {
+    "params": 137754,
+    "flops": 6841600,
+    "gflops": 0.0068,
+    "size_mb": 0.564,
+    "gpu_latency_ms": {
+      "mean_ms": 0.166,
+      "median_ms": 0.166,
+      "p95_ms": 0.167
+    },
+    "cpu8_latency_ms": {
+      "mean_ms": 0.118,
+      "median_ms": 0.114,
+      "p95_ms": 0.13
+    },
+    "best_epoch": 8
+  }
+}

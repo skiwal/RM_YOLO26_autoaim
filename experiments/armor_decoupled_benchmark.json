@@ -1,0 +1,63 @@
+{
+  "corner_model": {
+    "params": 791848,
+    "state_tensors": 793197,
+    "flops": 500238336,
+    "gflops": 0.5002,
+    "size_mb": 3.183,
+    "gpu_latency_ms": {
+      "mean_ms": 0.376,
+      "median_ms": 0.376,
+      "p95_ms": 0.377,
+      "fps": 2662.07
+    },
+    "cpu_latency_ms": {
+      "1": {
+        "mean_ms": 4.754,
+        "median_ms": 4.743,
+        "p95_ms": 4.82,
+        "fps": 210.35
+      },
+      "8": {
+        "mean_ms": 1.268,
+        "median_ms": 1.264,
+        "p95_ms": 1.282,
+        "fps": 788.49
+      }
+    },
+    "best_epoch": 20
+  },
+  "classifier": {
+    "params": 792364,
+    "state_tensors": 793713,
+    "flops": 187632640,
+    "gflops": 0.1876,
+    "size_mb": 3.185,
+    "gpu_latency_ms": {
+      "mean_ms": 0.378,
+      "median_ms": 0.378,
+      "p95_ms": 0.379,
+      "fps": 2645.4
+    },
+    "cpu_latency_ms": {
+      "1": {
+        "mean_ms": 1.573,
+        "median_ms": 1.573,
+        "p95_ms": 1.579,
+        "fps": 635.68
+      },
+      "8": {
+        "mean_ms": 0.505,
+        "median_ms": 0.505,
+        "p95_ms": 0.509,
+        "fps": 1980.65
+      }
+    },
+    "best_epoch": 18
+  },
+  "total": {
+    "params": 1584212,
+    "gflops": 0.6878,
+    "gpu_latency_sum_ms": 0.754
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "exp_id": "pw_smoke",
+  "type": "width_pruning",
+  "width_factor": 0.75,
+  "scale_n": [
+    0.5,
+    0.1875,
+    1024
+  ],
+  "elapsed_sec": 124.7,
+  "map50": 0.032572986174421004,
+  "map50_95": 0.00990724006947633,
+  "pose_map50": 0.0370012412569613,
+  "pose_map50_95": 0.024306582042247563,
+  "best_pt": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/pw_smoke/weights/best.pt",
+  "last_pt": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/pw_smoke/weights/last.pt"
+}

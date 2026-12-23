@@ -1,0 +1,13 @@
+{
+  "stage": "8_candidate_crop_robustness",
+  "baseline_candidate": {"n": 739, "mean_corner_err_orig_px": 13.074531627378672, "median_err_orig_px": 10.478025454090922, "pck_5px_orig": 0.07713125845737483, "pck_10px_orig": 0.4546684709066306},
+  "baseline_oracle": {"n": 1039, "mean_corner_err_crop_px": 5.94794225692749, "pck5_crop_px": 0.5139557266602502, "pck10_crop_px": 0.8421559191530318},
+  "attempts": [
+    {"name": "training-free recenter", "result": "13.0745->13.0702 iter3, no change", "usable": false},
+    {"name": "r1_jitter", "best_epoch": 2, "best_candidate_mean": 12.719461925418017, "best_candidate_pck5": 0.07848443843031123, "oracle_mean": 6.3289875984191895, "status": "aborted dataloader worker OOM", "usable": false},
+    {"name": "r2_bank", "best_epoch": 5, "best_candidate_mean": 12.431463512884644, "best_candidate_pck5": 0.07983761840324763, "oracle_mean": 7.182624340057373, "status": "hit 600s timeout at ep6, saved best", "usable": false},
+    {"name": "r3_cand", "best_epoch": 4, "best_candidate_mean": 12.79070456661046, "best_candidate_pck5": 0.07848443843031123, "oracle_mean": 6.356226444244385, "usable": false},
+    {"name": "r4_coord", "best_epoch": 1, "best_candidate_mean": 12.710430322917402, "best_candidate_pck5": 0.07577807848443843, "oracle_mean": 6.494373798370361, "usable": false}
+  ],
+  "verdict": "no usable improvement; best candidate gain only -0.64px and oracle degrades"
+}

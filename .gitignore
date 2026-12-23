@@ -1,0 +1,36 @@
+# ===== 大型数据集与原始下载（不上传 GitHub）=====
+data/
+datasets/
+data_downloads/
+downloads/
+
+# ===== 模型权重、缓存与二进制中间产物 =====
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# ===== 训练运行输出与临时文件 =====
+runs/
+*.log
+*.tmp
+training.pid
+.DS_Store
+*~
+*.swp
+
+# ===== Python / 虚拟环境 =====
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# ===== 编辑器 =====
+.idea/
+.vscode/

@@ -1,0 +1,2 @@
+exp_id,weights,imgsz,params,gflops,pt_mb,onnx_mb,map50,map50_95,pose_map50,pose_map50_95,gpu_forward_ms_mean,gpu_forward_ms_median,gpu_forward_ms_p95,gpu_fps,e2e_predict_ms_mean,e2e_fps,ort_cpu_ms_mean,ort_cpu_fps,timestamp,notes
+b01_yolo26n_pose_baseline,experiments/b01_yolo26n_pose_baseline/weights/best.pt,640,2716488,6.466,5.62,9.747,0.7972601707286371,0.664680667835457,0.7976819690569805,0.7922846395002338,3.74,3.711,3.784,267.41,3.387,295.27,9.171,109.04,2026-12-17 04:51:10,"baseline 150ep AdamW cosLR, 4-keypoint 36-class pose, pretrained yolo26n-pose"

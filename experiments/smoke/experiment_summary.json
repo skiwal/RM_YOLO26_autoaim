@@ -1,0 +1,9 @@
+{
+  "elapsed_sec": 48.3,
+  "map50": 0.08927913004421877,
+  "map50_95": 0.0367401330235301,
+  "pose_map50": 0.09515121683579664,
+  "pose_map50_95": 0.08313219302065009,
+  "best_pt": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/smoke/weights/best.pt",
+  "last_pt": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/smoke/weights/last.pt"
+}

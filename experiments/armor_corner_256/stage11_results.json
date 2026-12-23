@@ -1,0 +1,46 @@
+{
+  "stage": 11,
+  "subject": "256-candidate CornerNet from-scratch retrain vs Stage10 fine-tune",
+  "date": "2026-12-18",
+  "files": {
+    "scratch_log": "experiments/armor_corner_256/corner_256_scratch.log",
+    "scratch_best": "experiments/armor_corner_256/corner_256_scratch/best.pt",
+    "resume_results": "experiments/armor_corner_256/corner_256_scratch_resume/train_results.json",
+    "funnel_scratch_ep18": "experiments/armor_corner_256/funnel_scratch_ep18.json",
+    "funnel_scratch_resume_best": "experiments/armor_corner_256/funnel_scratch_resume_best.json",
+    "funnel_stage10_finetune": "experiments/armor_corner_256/funnel_ft1_best.json"
+  },
+  "stage10_finetune": {
+    "mean_corner_err_orig_px": 9.31916,
+    "pck5_orig": 0.2320717,
+    "pck10_orig": 0.713147,
+    "success_pck5_n": 196,
+    "success_pck5_rate_of_1039": 0.18864,
+    "success_pck10_n": 544
+  },
+  "scratch_ep18": {
+    "mean_corner_err_orig_px": 9.18485,
+    "pck5_orig": 0.2320717,
+    "pck10_orig": 0.7181275,
+    "success_pck5_n": 189,
+    "success_pck5_rate_of_1039": 0.18191,
+    "success_pck10_n": 530
+  },
+  "scratch_resume_best": {
+    "mean_corner_err_orig_px": 9.184637,
+    "pck5_orig": 0.2290837,
+    "pck10_orig": 0.7211155,
+    "success_pck5_n": 187,
+    "success_pck5_rate_of_1039": 0.18,
+    "success_pck10_n": 527
+  },
+  "scratch_training": {
+    "epochs_total": 30,
+    "epochs_before_reboot": 18,
+    "epochs_resume": 12,
+    "resume_elapsed_s": 713.2,
+    "best_epoch_ep18": 18,
+    "best_epoch_resume": 8
+  },
+  "conclusion": "from-scratch retrain does not beat Stage10 fine-tune: corner mean 9.185 vs 9.319, pck5@hit equal 23.21%, end-to-end 18.19% vs 18.86%"
+}

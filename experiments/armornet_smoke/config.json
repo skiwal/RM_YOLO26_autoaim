@@ -1,0 +1,13 @@
+{
+  "out": "experiments/armornet_smoke",
+  "epochs": 2,
+  "batch": 16,
+  "lr": 0.001,
+  "wd": 0.0005,
+  "width": 1.0,
+  "workers": 0,
+  "seed": 0,
+  "limit": 64,
+  "val_every": 1,
+  "resume": ""
+}

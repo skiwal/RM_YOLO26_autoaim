@@ -1,0 +1,108 @@
+[
+  {
+    "exp_id": "armornet_a01",
+    "type": "armornet_from_scratch",
+    "best_epoch": 25,
+    "size_mb": 0.562,
+    "params": 126553,
+    "state_tensors": 129970,
+    "flops": 250745600,
+    "gflops": 0.251,
+    "gpu_latency_ms": {
+      "mean_ms": 0.543,
+      "median_ms": 0.542,
+      "p95_ms": 0.552,
+      "fps": 1841.76
+    },
+    "cpu_latency_ms": {
+      "1": {
+        "mean_ms": 4.446,
+        "median_ms": 4.43,
+        "p95_ms": 4.527,
+        "fps": 224.91
+      },
+      "2": {
+        "mean_ms": 3.602,
+        "median_ms": 3.547,
+        "p95_ms": 3.704,
+        "fps": 277.59
+      },
+      "4": {
+        "mean_ms": 2.514,
+        "median_ms": 2.452,
+        "p95_ms": 2.988,
+        "fps": 397.83
+      },
+      "8": {
+        "mean_ms": 2.471,
+        "median_ms": 2.474,
+        "p95_ms": 2.519,
+        "fps": 404.7
+      },
+      "14": {
+        "mean_ms": 3.28,
+        "median_ms": 3.032,
+        "p95_ms": 4.427,
+        "fps": 304.83
+      }
+    },
+    "map50": 0.05553398315266028,
+    "map50_95": 0.014230261716253769,
+    "pose_map50": 0.10144667043653893,
+    "pose_map50_95": 0.06725376645810227,
+    "imgsz": 320
+  },
+  {
+    "exp_id": "armornet_a02_kd",
+    "type": "armornet_kd",
+    "best_epoch": 30,
+    "size_mb": 0.562,
+    "params": 126553,
+    "state_tensors": 129970,
+    "flops": 250745600,
+    "gflops": 0.251,
+    "gpu_latency_ms": {
+      "mean_ms": 0.54,
+      "median_ms": 0.54,
+      "p95_ms": 0.544,
+      "fps": 1850.56
+    },
+    "cpu_latency_ms": {
+      "1": {
+        "mean_ms": 3.715,
+        "median_ms": 3.711,
+        "p95_ms": 3.732,
+        "fps": 269.19
+      },
+      "2": {
+        "mean_ms": 2.645,
+        "median_ms": 2.641,
+        "p95_ms": 2.681,
+        "fps": 378.11
+      },
+      "4": {
+        "mean_ms": 2.031,
+        "median_ms": 2.013,
+        "p95_ms": 2.022,
+        "fps": 492.44
+      },
+      "8": {
+        "mean_ms": 2.025,
+        "median_ms": 2.024,
+        "p95_ms": 2.035,
+        "fps": 493.94
+      },
+      "14": {
+        "mean_ms": 2.327,
+        "median_ms": 1.999,
+        "p95_ms": 3.251,
+        "fps": 429.66
+      }
+    },
+    "map50": 0.14910503056429777,
+    "map50_95": 0.0678324591817799,
+    "pose_map50": 0.1507979002197689,
+    "pose_map50_95": 0.09631426561676924,
+    "imgsz": 320
+  }
+]

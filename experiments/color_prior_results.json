@@ -1,0 +1,25 @@
+{
+  "split": "val",
+  "images": 607,
+  "instances": 1039,
+  "pixel_band_coverage": {
+    "definition": "fraction of GT light-bar-banded pixels with colour energy >=15 on validation images",
+    "mean": 0.3428,
+    "median": 0.3279,
+    "p10": 0.1339,
+    "object_frac_gt_2pct": 0.999
+  },
+  "per_colour_mean_coverage": {
+    "B": 0.3255,
+    "R": 0.3778,
+    "N": 0.4574,
+    "P": null
+  },
+  "mask_area_frac_mean": 0.2809,
+  "topk_peak_recall": {
+    "20": 0.4264,
+    "50": 0.5871,
+    "100": 0.7305
+  },
+  "notes": "Parameter-free colour score is only a soft prior: pixel-level recall is high but top-K peaks include arena clutter, so a learned corner model is still needed for precise localisation."
+}

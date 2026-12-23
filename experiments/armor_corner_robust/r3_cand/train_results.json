@@ -1,0 +1,85 @@
+{
+  "args": {
+    "epochs": 4,
+    "batch": 256,
+    "lr": 0.0001,
+    "p_jitter": 0.8,
+    "limit": 0,
+    "workers": 4,
+    "use_bank": false,
+    "cand_train": true,
+    "init": "/home/ubuntu/code/RM_YOLO26_autoaim/experiments/armor_corner/best.pt",
+    "out": "experiments/armor_corner_robust/r3_cand"
+  },
+  "baseline_candidate": {
+    "n": 739,
+    "mean_corner_err_orig_px": 13.074531627378672,
+    "median_err_orig_px": 10.478025454090922,
+    "pck_2px_orig": 0.0,
+    "pck_5px_orig": 0.07713125845737483,
+    "pck_10px_orig": 0.4546684709066306
+  },
+  "baseline_oracle": {
+    "mean_corner_err_crop_px": 5.94794225692749,
+    "median": 4.824286460876465,
+    "pck5_crop_px": 0.5139557266602502,
+    "pck10_crop_px": 0.8421559191530318,
+    "n": 1039
+  },
+  "best_candidate_mean": 12.79070456661046,
+  "history": [
+    {
+      "ep": 1,
+      "loss": 0.10327118341075747,
+      "n": 739,
+      "mean_corner_err_orig_px": 14.406229811088206,
+      "median_err_orig_px": 11.668327898658907,
+      "pck_2px_orig": 0.0040595399188092015,
+      "pck_5px_orig": 0.07442489851150202,
+      "pck_10px_orig": 0.38159675236806495,
+      "oracle_mean": 7.746744155883789,
+      "oracle_pck5": 0.314725697786333,
+      "elapsed_s": 83.3
+    },
+    {
+      "ep": 2,
+      "loss": 0.10150484858374846,
+      "n": 739,
+      "mean_corner_err_orig_px": 12.885039252780043,
+      "median_err_orig_px": 10.316444826001707,
+      "pck_2px_orig": 0.0,
+      "pck_5px_orig": 0.07307171853856563,
+      "pck_10px_orig": 0.476319350473613,
+      "oracle_mean": 6.268008708953857,
+      "oracle_pck5": 0.5101058710298364,
+      "elapsed_s": 166.4
+    },
+    {
+      "ep": 3,
+      "loss": 0.10149319293467622,
+      "n": 739,
+      "mean_corner_err_orig_px": 13.040374311332732,
+      "median_err_orig_px": 10.408914314945003,
+      "pck_2px_orig": 0.0,
+      "pck_5px_orig": 0.07307171853856563,
+      "pck_10px_orig": 0.4546684709066306,
+      "oracle_mean": 6.088176250457764,
+      "oracle_pck5": 0.507218479307026,
+      "elapsed_s": 249.4
+    },
+    {
+      "ep": 4,
+      "loss": 0.10143239482452995,
+      "n": 739,
+      "mean_corner_err_orig_px": 12.79070456661046,
+      "median_err_orig_px": 10.306537606078814,
+      "pck_2px_orig": 0.0,
+      "pck_5px_orig": 0.07848443843031123,
+      "pck_10px_orig": 0.48308525033829497,
+      "oracle_mean": 6.356226444244385,
+      "oracle_pck5": 0.5014436958614052,
+      "elapsed_s": 332.1
+    }
+  ],
+  "elapsed_s": 332.1
+}

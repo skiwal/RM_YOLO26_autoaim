@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "n_val": 607,
+    "n_instances": 1039,
+    "definition": "recall@K = any of top-K heatmap peaks inside GT bbox; baselines from armor_proposal/eval_results.json",
+    "formula": "sigmoid(logit + lam*E32), E32 = avgpool4(color_energy_channel); no crop/no mask"
+  },
+  "baseline": {
+    "recall@1": 0.4418,
+    "recall@5": 0.692,
+    "recall@20": 0.7113,
+    "recall@50": 0.7151,
+    "recall@100": 0.7295
+  },
+  "color_channel_zero_at_inference": {
+    "recall@1": 0.3407,
+    "recall@5": 0.5784,
+    "recall@20": 0.6227,
+    "recall@50": 0.6381,
+    "recall@100": 0.6535
+  },
+  "bias_grid_avg": [
+    {
+      "lam": 0.0,
+      "recall@1": 0.4418,
+      "recall@5": 0.692,
+      "recall@20": 0.7113,
+      "recall@50": 0.7151,
+      "recall@100": 0.7295
+    },
+    {
+      "lam": 0.25,
+      "recall@1": 0.4418,
+      "recall@5": 0.692,
+      "recall@20": 0.7122,
+      "recall@50": 0.7161,
+      "recall@100": 0.7295
+    },
+    {
+      "lam": 0.5,
+      "recall@1": 0.4408,
+      "recall@5": 0.6939,
+      "recall@20": 0.7132,
+      "recall@50": 0.7151,
+      "recall@100": 0.7305
+    },
+    {
+      "lam": 0.75,
+      "recall@1": 0.4408,
+      "recall@5": 0.6959,
+      "recall@20": 0.7141,
+      "recall@50": 0.718,
+      "recall@100": 0.7305
+    },
+    {
+      "lam": 1.0,
+      "recall@1": 0.4398,
+      "recall@5": 0.6968,
+      "recall@20": 0.7161,
+      "recall@50": 0.719,
+      "recall@100": 0.7334
+    },
+    {
+      "lam": 1.5,
+      "recall@1": 0.4408,
+      "recall@5": 0.6978,
+      "recall@20": 0.719,
+      "recall@50": 0.7199,
+      "recall@100": 0.7344
+    },
+    {
+      "lam": 2.0,
+      "recall@1": 0.435,
+      "recall@5": 0.6949,
+      "recall@20": 0.7209,
+      "recall@50": 0.7228,
+      "recall@100": 0.7363
+    },
+    {
+      "lam": 3.0,
+      "recall@1": 0.4302,
+      "recall@5": 0.691,
+      "recall@20": 0.719,
+      "recall@50": 0.7199,
+      "recall@100": 0.7344
+    },
+    {
+      "lam": 5.0,
+      "recall@1": 0.4167,
+      "recall@5": 0.6603,
+      "recall@20": 0.7036,
+      "recall@50": 0.7093,
+      "recall@100": 0.7247
+    },
+    {
+      "lam": 8.0,
+      "recall@1": 0.3696,
+      "recall@5": 0.6035,
+      "recall@20": 0.6785,
+      "recall@50": 0.6853,
+      "recall@100": 0.7045
+    },
+    {
+      "lam": 10.0,
+      "recall@1": 0.3369,
+      "recall@5": 0.5476,
+      "recall@20": 0.6603,
+      "recall@50": 0.6699,
+      "recall@100": 0.6872
+    }
+  ],
+  "bias_grid_max": [
+    {
+      "lam": 0.0,
+      "recall@1": 0.4418,
+      "recall@5": 0.692,
+      "recall@20": 0.7113,
+      "recall@50": 0.7151,
+      "recall@100": 0.7295
+    },
+    {
+      "lam": 0.25,
+      "recall@1": 0.4418,
+      "recall@5": 0.693,
+      "recall@20": 0.7122,
+      "recall@50": 0.7161,
+      "recall@100": 0.7295
+    },
+    {
+      "lam": 0.5,
+      "recall@1": 0.4398,
+      "recall@5": 0.6968,
+      "recall@20": 0.7132,
+      "recall@50": 0.717,
+      "recall@100": 0.7295
+    },
+    {
+      "lam": 0.75,
+      "recall@1": 0.4389,
+      "recall@5": 0.6978,
+      "recall@20": 0.7141,
+      "recall@50": 0.7161,
+      "recall@100": 0.7276
+    },
+    {
+      "lam": 1.0,
+      "recall@1": 0.4389,
+      "recall@5": 0.6978,
+      "recall@20": 0.7141,
+      "recall@50": 0.717,
+      "recall@100": 0.7276
+    },
+    {
+      "lam": 1.5,
+      "recall@1": 0.436,
+      "recall@5": 0.7026,
+      "recall@20": 0.717,
+      "recall@50": 0.718,
+      "recall@100": 0.7315
+    },
+    {
+      "lam": 2.0,
+      "recall@1": 0.4341,
+      "recall@5": 0.7007,
+      "recall@20": 0.718,
+      "recall@50": 0.7199,
+      "recall@100": 0.7315
+    },
+    {
+      "lam": 3.0,
+      "recall@1": 0.4264,
+      "recall@5": 0.6949,
+      "recall@20": 0.7141,
+      "recall@50": 0.7199,
+      "recall@100": 0.7324
+    },
+    {
+      "lam": 5.0,
+      "recall@1": 0.4139,
+      "recall@5": 0.6766,
+      "recall@20": 0.7045,
+      "recall@50": 0.7122,
+      "recall@100": 0.7276
+    },
+    {
+      "lam": 8.0,
+      "recall@1": 0.3956,
+      "recall@5": 0.6266,
+      "recall@20": 0.6814,
+      "recall@50": 0.6901,
+      "recall@100": 0.7055
+    },
+    {
+      "lam": 10.0,
+      "recall@1": 0.3773,
+      "recall@5": 0.59,
+      "recall@20": 0.6641,
+      "recall@50": 0.6766,
+      "recall@100": 0.6949
+    }
+  ],
+  "best_avg": {
+    "lam": 2.0,
+    "recall@1": 0.435,
+    "recall@5": 0.6949,
+    "recall@20": 0.7209,
+    "recall@50": 0.7228,
+    "recall@100": 0.7363,
+    "delta_recall@20": 0.0096,
+    "gained_hits": 11,
+    "lost_hits": 1
+  },
+  "best_max": {
+    "lam": 2.0,
+    "recall@1": 0.4341,
+    "recall@5": 0.7007,
+    "recall@20": 0.718,
+    "recall@50": 0.7199,
+    "recall@100": 0.7315
+  },
+  "by_num_objects_recall20": {
+    "baseline": {
+      "single": 0.7544,
+      "multi": 0.695
+    },
+    "best_avg": {
+      "single": 0.7509,
+      "multi": 0.7095
+    }
+  },
+  "split_half": {
+    "pick_on_even_read_odd": [
+      2.0,
+      0.7196969696969697
+    ],
+    "pick_on_odd_read_even": [
+      3.0,
+      0.7221135029354208
+    ],
+    "baseline_even": 0.7102272727272727,
+    "baseline_odd": 0.7123287671232876
+  },
+  "notes": "lam makes an external scalar bias on the heatmap logits; baseline ProposalNet already takes colour energy as a 4th input channel, so this tests the extra explicit weighting over early fusion."
+}
