@@ -1,0 +1,4 @@
+# Windows x86_64 reference versions. Use compatible builds for the target ARM CPU.
+numpy==1.24.4
+opencv-python==4.10.0.84
+openvino==2024.6.0

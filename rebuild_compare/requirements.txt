@@ -1,0 +1,9 @@
+# Reference training environment (Python 3.11). Reuse existing compatible installs.
+-r requirements-runtime.txt
+torch==2.2.1
+torchvision==0.17.1
+ultralytics==8.4.243
+onnx==1.16.1
+scipy==1.11.3
+pillow>=10,<11
+PyYAML>=6,<7

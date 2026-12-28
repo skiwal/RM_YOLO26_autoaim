@@ -1,0 +1,11 @@
+# Local inputs, generated results, and board bundles
+/work/
+*.bin
+*.xml
+*.zip
+*.tar
+*.tar.gz
+*.jpg
+*.jpeg
+*.png
+.cfg/

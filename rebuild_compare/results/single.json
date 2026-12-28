@@ -1,0 +1,1461 @@
+{
+  "machine": "AMD64",
+  "os": "Windows",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13600K",
+  "ov": "2024.6.0-17404-4c0f47d2335-releases/2024/6",
+  "cv": "4.10.0",
+  "images": [
+    [
+      1080,
+      1440
+    ],
+    [
+      480,
+      640
+    ]
+  ],
+  "settings": {
+    "main": "runs/p34/native/mixed_armor_1440/images/val",
+    "omni": "runs/p34/native/mixed_armor_640/images/val",
+    "v5": "work/reference/yolov5.xml",
+    "reference_dir": null,
+    "team": false,
+    "power_uw": null,
+    "temp_mc": null,
+    "models": [
+      "v5",
+      "slim",
+      "m26",
+      "n26",
+      "w75",
+      "a_w75",
+      "a_5",
+      "a_45",
+      "b_fixed",
+      "b_detail",
+      "b_wide",
+      "b_sep",
+      "c_k5",
+      "t_k5",
+      "d",
+      "dfull",
+      "q_u_shape_fine_k5",
+      "q_u_shape_fine_g25_k5"
+    ],
+    "mode": "single",
+    "rounds": 3,
+    "images": 40,
+    "iters": 40,
+    "seconds": 10,
+    "threshold": 0.7,
+    "zoom": 1.0,
+    "threads": 1,
+    "out": "single.json"
+  },
+  "runs": [
+    {
+      "round": 1,
+      "tag": "v5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.7700970999430865,
+          "cpu_ms_per_frame": 19.140625,
+          "detections": 51,
+          "local_calls": 0.0,
+          "p50_ms": 19.2007,
+          "p95_ms": 20.0865,
+          "p99_ms": 20.2319
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.7543831998482347,
+          "cpu_ms_per_frame": 18.75,
+          "detections": 49,
+          "local_calls": 0.0,
+          "p50_ms": 18.6008,
+          "p95_ms": 19.3053,
+          "p99_ms": 24.4914
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "slim",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.5716421001125127,
+          "cpu_ms_per_frame": 14.453125,
+          "detections": 51,
+          "local_calls": 0.0,
+          "p50_ms": 14.224,
+          "p95_ms": 15.0784,
+          "p99_ms": 15.2292
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.5337550998665392,
+          "cpu_ms_per_frame": 13.671875,
+          "detections": 50,
+          "local_calls": 0.0,
+          "p50_ms": 13.3017,
+          "p95_ms": 13.9022,
+          "p99_ms": 14.0977
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "m26",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 16.435082799987867,
+          "cpu_ms_per_frame": 410.546875,
+          "detections": 30,
+          "local_calls": 0.0,
+          "p50_ms": 409.0511,
+          "p95_ms": 425.4269,
+          "p99_ms": 447.3681
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 16.327412700047716,
+          "cpu_ms_per_frame": 407.03125,
+          "detections": 43,
+          "local_calls": 0.0,
+          "p50_ms": 407.4803,
+          "p95_ms": 418.7602,
+          "p99_ms": 426.342
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "n26",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.6197319000493735,
+          "cpu_ms_per_frame": 40.625,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 40.1993,
+          "p95_ms": 42.4119,
+          "p99_ms": 45.6617
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.5733465999364853,
+          "cpu_ms_per_frame": 39.453125,
+          "detections": 42,
+          "local_calls": 0.0,
+          "p50_ms": 39.3046,
+          "p95_ms": 40.2387,
+          "p99_ms": 40.3822
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "w75",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.0840169999282807,
+          "cpu_ms_per_frame": 26.953125,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 27.0358,
+          "p95_ms": 27.9482,
+          "p99_ms": 28.6436
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.0679089000914246,
+          "cpu_ms_per_frame": 26.953125,
+          "detections": 35,
+          "local_calls": 0.0,
+          "p50_ms": 26.6378,
+          "p95_ms": 27.6556,
+          "p99_ms": 27.7837
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "a_w75",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.02687199995853,
+          "cpu_ms_per_frame": 25.78125,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 25.6833,
+          "p95_ms": 26.2432,
+          "p99_ms": 26.3125
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.0038863001391292,
+          "cpu_ms_per_frame": 25.0,
+          "detections": 35,
+          "local_calls": 0.0,
+          "p50_ms": 25.0491,
+          "p95_ms": 25.6319,
+          "p99_ms": 25.8946
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "a_5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.957393900025636,
+          "cpu_ms_per_frame": 23.828125,
+          "detections": 15,
+          "local_calls": 0.0,
+          "p50_ms": 23.8953,
+          "p95_ms": 24.5982,
+          "p99_ms": 25.2727
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.9361193000804633,
+          "cpu_ms_per_frame": 23.4375,
+          "detections": 33,
+          "local_calls": 0.0,
+          "p50_ms": 23.0417,
+          "p95_ms": 24.8098,
+          "p99_ms": 29.1142
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "a_45",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.9012374999001622,
+          "cpu_ms_per_frame": 22.65625,
+          "detections": 15,
+          "local_calls": 0.0,
+          "p50_ms": 22.5025,
+          "p95_ms": 23.2983,
+          "p99_ms": 23.6165
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.8822106001898646,
+          "cpu_ms_per_frame": 22.265625,
+          "detections": 33,
+          "local_calls": 0.0,
+          "p50_ms": 22.0068,
+          "p95_ms": 22.694,
+          "p99_ms": 22.914
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "b_fixed",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.16096440004184842,
+          "cpu_ms_per_frame": 3.90625,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 3.8617,
+          "p95_ms": 4.1288,
+          "p99_ms": 7.796
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.15008820011280477,
+          "cpu_ms_per_frame": 3.515625,
+          "detections": 8,
+          "local_calls": 0.0,
+          "p50_ms": 3.6857,
+          "p95_ms": 4.0985,
+          "p99_ms": 4.2349
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "b_detail",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.18049659999087453,
+          "cpu_ms_per_frame": 4.6875,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 4.4738,
+          "p95_ms": 4.8361,
+          "p99_ms": 5.7409
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.1850909001659602,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 4.4716,
+          "p95_ms": 6.1025,
+          "p99_ms": 6.6881
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "b_wide",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.46508420002646744,
+          "cpu_ms_per_frame": 11.328125,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 11.5236,
+          "p95_ms": 12.3903,
+          "p99_ms": 12.7052
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.44112000009045005,
+          "cpu_ms_per_frame": 10.9375,
+          "detections": 12,
+          "local_calls": 0.0,
+          "p50_ms": 10.9945,
+          "p95_ms": 11.4736,
+          "p99_ms": 11.8563
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "b_sep",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.4330511000007391,
+          "cpu_ms_per_frame": 10.546875,
+          "detections": 5,
+          "local_calls": 0.0,
+          "p50_ms": 10.7051,
+          "p95_ms": 11.9346,
+          "p99_ms": 12.0413
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.4026965999510139,
+          "cpu_ms_per_frame": 10.15625,
+          "detections": 8,
+          "local_calls": 0.0,
+          "p50_ms": 10.0744,
+          "p95_ms": 10.3146,
+          "p99_ms": 10.4571
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "c_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 2.607499999925494,
+          "cpu_ms_per_frame": 64.84375,
+          "detections": 24,
+          "local_calls": 0.65,
+          "p50_ms": 63.0477,
+          "p95_ms": 77.2506,
+          "p99_ms": 93.6351
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.8827885999344289,
+          "cpu_ms_per_frame": 21.875,
+          "detections": 30,
+          "local_calls": 0.75,
+          "p50_ms": 22.2178,
+          "p95_ms": 24.422,
+          "p99_ms": 24.7115
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "t_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.173588200006634,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 23,
+          "local_calls": 0.85,
+          "p50_ms": 4.4339,
+          "p95_ms": 5.3235,
+          "p99_ms": 5.6203
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.17266340018250048,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 29,
+          "local_calls": 0.725,
+          "p50_ms": 4.3737,
+          "p95_ms": 4.9756,
+          "p99_ms": 5.6506
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "d",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.22530689998529851,
+          "cpu_ms_per_frame": 5.859375,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 5.5559,
+          "p95_ms": 6.1906,
+          "p99_ms": 6.5834
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.044378999853506684,
+          "cpu_ms_per_frame": 1.171875,
+          "detections": 4,
+          "local_calls": 0.0,
+          "p50_ms": 1.0957,
+          "p95_ms": 1.2275,
+          "p99_ms": 1.2814
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "dfull",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.2663039001636207,
+          "cpu_ms_per_frame": 6.640625,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 6.3721,
+          "p95_ms": 8.4255,
+          "p99_ms": 9.8519
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.2007838999852538,
+          "cpu_ms_per_frame": 5.078125,
+          "detections": 9,
+          "local_calls": 0.0,
+          "p50_ms": 4.9361,
+          "p95_ms": 5.4929,
+          "p99_ms": 7.0448
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "q_u_shape_fine_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.2477653999812901,
+          "cpu_ms_per_frame": 5.859375,
+          "detections": 37,
+          "local_calls": 3.875,
+          "p50_ms": 6.3422,
+          "p95_ms": 7.6973,
+          "p99_ms": 7.736
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.1917993000242859,
+          "cpu_ms_per_frame": 4.6875,
+          "detections": 46,
+          "local_calls": 2.575,
+          "p50_ms": 4.7788,
+          "p95_ms": 6.4813,
+          "p99_ms": 6.5058
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "q_u_shape_fine_g25_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.1929494000505656,
+          "cpu_ms_per_frame": 4.6875,
+          "detections": 37,
+          "local_calls": 2.325,
+          "p50_ms": 4.6575,
+          "p95_ms": 6.4298,
+          "p99_ms": 7.0686
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.16124010016210377,
+          "cpu_ms_per_frame": 3.90625,
+          "detections": 46,
+          "local_calls": 1.5,
+          "p50_ms": 3.8227,
+          "p95_ms": 5.0682,
+          "p99_ms": 5.1795
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "q_u_shape_fine_g25_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.21266989992000163,
+          "cpu_ms_per_frame": 5.46875,
+          "detections": 37,
+          "local_calls": 2.325,
+          "p50_ms": 5.1616,
+          "p95_ms": 7.0714,
+          "p99_ms": 7.3685
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.17013220000080764,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 46,
+          "local_calls": 1.5,
+          "p50_ms": 3.9964,
+          "p95_ms": 5.3874,
+          "p99_ms": 5.9122
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "q_u_shape_fine_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.24700719979591668,
+          "cpu_ms_per_frame": 6.25,
+          "detections": 37,
+          "local_calls": 3.875,
+          "p50_ms": 6.5313,
+          "p95_ms": 7.3607,
+          "p99_ms": 8.522
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.19941750005818903,
+          "cpu_ms_per_frame": 5.078125,
+          "detections": 46,
+          "local_calls": 2.575,
+          "p50_ms": 4.9914,
+          "p95_ms": 6.4529,
+          "p99_ms": 6.5783
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "dfull",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.2247596001252532,
+          "cpu_ms_per_frame": 5.078125,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 5.5232,
+          "p95_ms": 6.083,
+          "p99_ms": 6.2842
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.2099770000204444,
+          "cpu_ms_per_frame": 5.078125,
+          "detections": 9,
+          "local_calls": 0.0,
+          "p50_ms": 5.0447,
+          "p95_ms": 6.2476,
+          "p99_ms": 6.703
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "d",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.24585910001769662,
+          "cpu_ms_per_frame": 6.25,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 6.0368,
+          "p95_ms": 7.0627,
+          "p99_ms": 7.3683
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.04557529999874532,
+          "cpu_ms_per_frame": 1.171875,
+          "detections": 4,
+          "local_calls": 0.0,
+          "p50_ms": 1.1239,
+          "p95_ms": 1.2458,
+          "p99_ms": 1.3202
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "t_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.1775081001687795,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 23,
+          "local_calls": 0.85,
+          "p50_ms": 4.5581,
+          "p95_ms": 5.5398,
+          "p99_ms": 5.6122
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.18080620002001524,
+          "cpu_ms_per_frame": 4.6875,
+          "detections": 29,
+          "local_calls": 0.725,
+          "p50_ms": 4.6754,
+          "p95_ms": 5.1696,
+          "p99_ms": 5.6805
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "c_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 2.6941498999949545,
+          "cpu_ms_per_frame": 66.796875,
+          "detections": 24,
+          "local_calls": 0.65,
+          "p50_ms": 65.1312,
+          "p95_ms": 84.8667,
+          "p99_ms": 90.2195
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.8809971001464874,
+          "cpu_ms_per_frame": 21.875,
+          "detections": 30,
+          "local_calls": 0.75,
+          "p50_ms": 22.0243,
+          "p95_ms": 24.5979,
+          "p99_ms": 25.0049
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "b_sep",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.4204170999582857,
+          "cpu_ms_per_frame": 10.546875,
+          "detections": 5,
+          "local_calls": 0.0,
+          "p50_ms": 10.457,
+          "p95_ms": 10.7819,
+          "p99_ms": 11.0548
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.3985537001863122,
+          "cpu_ms_per_frame": 9.765625,
+          "detections": 8,
+          "local_calls": 0.0,
+          "p50_ms": 9.9952,
+          "p95_ms": 10.2558,
+          "p99_ms": 10.4671
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "b_wide",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.4604154000990093,
+          "cpu_ms_per_frame": 11.328125,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 11.3971,
+          "p95_ms": 12.0463,
+          "p99_ms": 12.4577
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.4339292999356985,
+          "cpu_ms_per_frame": 10.9375,
+          "detections": 12,
+          "local_calls": 0.0,
+          "p50_ms": 10.8312,
+          "p95_ms": 11.1726,
+          "p99_ms": 11.3391
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "b_detail",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.17310840007849038,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 4.2713,
+          "p95_ms": 4.5969,
+          "p99_ms": 4.7378
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.16896519996225834,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 4.1993,
+          "p95_ms": 4.5131,
+          "p99_ms": 4.6414
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "b_fixed",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.16655109985731542,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 4.1531,
+          "p95_ms": 4.3829,
+          "p99_ms": 4.5669
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.1610326999798417,
+          "cpu_ms_per_frame": 3.90625,
+          "detections": 8,
+          "local_calls": 0.0,
+          "p50_ms": 3.9962,
+          "p95_ms": 4.2392,
+          "p99_ms": 4.6282
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "a_45",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.9240146998781711,
+          "cpu_ms_per_frame": 23.046875,
+          "detections": 15,
+          "local_calls": 0.0,
+          "p50_ms": 22.7964,
+          "p95_ms": 23.6554,
+          "p99_ms": 30.1116
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.8878456000238657,
+          "cpu_ms_per_frame": 22.265625,
+          "detections": 33,
+          "local_calls": 0.0,
+          "p50_ms": 21.9986,
+          "p95_ms": 23.0126,
+          "p99_ms": 24.9629
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "a_5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.9328739000484347,
+          "cpu_ms_per_frame": 23.046875,
+          "detections": 15,
+          "local_calls": 0.0,
+          "p50_ms": 23.236,
+          "p95_ms": 23.7352,
+          "p99_ms": 24.2578
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.9433468000497669,
+          "cpu_ms_per_frame": 23.046875,
+          "detections": 33,
+          "local_calls": 0.0,
+          "p50_ms": 23.1283,
+          "p95_ms": 26.5078,
+          "p99_ms": 29.4718
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "a_w75",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.027421300066635,
+          "cpu_ms_per_frame": 25.78125,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 25.6892,
+          "p95_ms": 26.4053,
+          "p99_ms": 26.6102
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.0005860000383109,
+          "cpu_ms_per_frame": 25.0,
+          "detections": 35,
+          "local_calls": 0.0,
+          "p50_ms": 24.9561,
+          "p95_ms": 25.6044,
+          "p99_ms": 25.8282
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "w75",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.0729161000344902,
+          "cpu_ms_per_frame": 26.953125,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 26.6891,
+          "p95_ms": 27.6069,
+          "p99_ms": 28.8448
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.0716491001658142,
+          "cpu_ms_per_frame": 26.953125,
+          "detections": 35,
+          "local_calls": 0.0,
+          "p50_ms": 26.6813,
+          "p95_ms": 27.8234,
+          "p99_ms": 28.0281
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "n26",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.6204543998464942,
+          "cpu_ms_per_frame": 40.234375,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 40.3289,
+          "p95_ms": 42.124,
+          "p99_ms": 42.57
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.5989856999367476,
+          "cpu_ms_per_frame": 39.84375,
+          "detections": 42,
+          "local_calls": 0.0,
+          "p50_ms": 39.8737,
+          "p95_ms": 41.6038,
+          "p99_ms": 42.1594
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "m26",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 16.332025500014424,
+          "cpu_ms_per_frame": 407.421875,
+          "detections": 30,
+          "local_calls": 0.0,
+          "p50_ms": 407.0954,
+          "p95_ms": 418.4645,
+          "p99_ms": 420.235
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 16.39092589984648,
+          "cpu_ms_per_frame": 408.984375,
+          "detections": 43,
+          "local_calls": 0.0,
+          "p50_ms": 407.0603,
+          "p95_ms": 424.2493,
+          "p99_ms": 436.8814
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "slim",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.5559099998790771,
+          "cpu_ms_per_frame": 13.671875,
+          "detections": 51,
+          "local_calls": 0.0,
+          "p50_ms": 13.7409,
+          "p95_ms": 15.009,
+          "p99_ms": 15.1364
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.5361026998143643,
+          "cpu_ms_per_frame": 13.671875,
+          "detections": 50,
+          "local_calls": 0.0,
+          "p50_ms": 13.2994,
+          "p95_ms": 14.406,
+          "p99_ms": 14.6525
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "v5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.7820065999403596,
+          "cpu_ms_per_frame": 19.921875,
+          "detections": 51,
+          "local_calls": 0.0,
+          "p50_ms": 19.459,
+          "p95_ms": 20.368,
+          "p99_ms": 20.7627
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.7644457998685539,
+          "cpu_ms_per_frame": 19.140625,
+          "detections": 49,
+          "local_calls": 0.0,
+          "p50_ms": 18.9166,
+          "p95_ms": 20.179,
+          "p99_ms": 23.8694
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "b_detail",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.1755689000710845,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 4.3682,
+          "p95_ms": 4.7076,
+          "p99_ms": 4.8575
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.16787260002456605,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 4.1777,
+          "p95_ms": 4.3473,
+          "p99_ms": 4.4641
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "b_wide",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.45950919995084405,
+          "cpu_ms_per_frame": 11.71875,
+          "detections": 7,
+          "local_calls": 0.0,
+          "p50_ms": 11.4836,
+          "p95_ms": 11.93,
+          "p99_ms": 12.1104
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.4342077998444438,
+          "cpu_ms_per_frame": 10.546875,
+          "detections": 12,
+          "local_calls": 0.0,
+          "p50_ms": 10.8519,
+          "p95_ms": 11.1129,
+          "p99_ms": 11.2985
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "b_sep",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.42965520010329783,
+          "cpu_ms_per_frame": 10.9375,
+          "detections": 5,
+          "local_calls": 0.0,
+          "p50_ms": 10.6209,
+          "p95_ms": 11.6759,
+          "p99_ms": 12.1715
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.4030102000106126,
+          "cpu_ms_per_frame": 9.765625,
+          "detections": 8,
+          "local_calls": 0.0,
+          "p50_ms": 9.9943,
+          "p95_ms": 10.7143,
+          "p99_ms": 10.9391
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "c_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 2.580068200128153,
+          "cpu_ms_per_frame": 64.453125,
+          "detections": 24,
+          "local_calls": 0.65,
+          "p50_ms": 61.6498,
+          "p95_ms": 76.3787,
+          "p99_ms": 82.927
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.8944502999074757,
+          "cpu_ms_per_frame": 22.65625,
+          "detections": 30,
+          "local_calls": 0.75,
+          "p50_ms": 22.208,
+          "p95_ms": 25.0812,
+          "p99_ms": 25.9564
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "t_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.1736123999580741,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 23,
+          "local_calls": 0.85,
+          "p50_ms": 4.4251,
+          "p95_ms": 5.1052,
+          "p99_ms": 5.7558
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.1669844000134617,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 29,
+          "local_calls": 0.725,
+          "p50_ms": 4.3291,
+          "p95_ms": 4.8994,
+          "p99_ms": 5.083
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "d",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.22559179994277656,
+          "cpu_ms_per_frame": 5.46875,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 5.5344,
+          "p95_ms": 6.5703,
+          "p99_ms": 6.8003
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.049573499942198396,
+          "cpu_ms_per_frame": 1.171875,
+          "detections": 4,
+          "local_calls": 0.0,
+          "p50_ms": 1.214,
+          "p95_ms": 1.4054,
+          "p99_ms": 1.5795
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "dfull",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.24574419995769858,
+          "cpu_ms_per_frame": 6.25,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 6.1126,
+          "p95_ms": 6.593,
+          "p99_ms": 6.9485
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.2090415998827666,
+          "cpu_ms_per_frame": 5.078125,
+          "detections": 9,
+          "local_calls": 0.0,
+          "p50_ms": 5.1498,
+          "p95_ms": 5.8917,
+          "p99_ms": 6.6046
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "q_u_shape_fine_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.2388033999595791,
+          "cpu_ms_per_frame": 5.859375,
+          "detections": 37,
+          "local_calls": 3.875,
+          "p50_ms": 6.3298,
+          "p95_ms": 6.963,
+          "p99_ms": 7.1982
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.19946670019999146,
+          "cpu_ms_per_frame": 5.078125,
+          "detections": 46,
+          "local_calls": 2.575,
+          "p50_ms": 4.952,
+          "p95_ms": 6.3974,
+          "p99_ms": 6.671
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "q_u_shape_fine_g25_k5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.1965848000254482,
+          "cpu_ms_per_frame": 4.6875,
+          "detections": 37,
+          "local_calls": 2.325,
+          "p50_ms": 4.7661,
+          "p95_ms": 6.5518,
+          "p99_ms": 6.92
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.17317319987341762,
+          "cpu_ms_per_frame": 4.296875,
+          "detections": 46,
+          "local_calls": 1.5,
+          "p50_ms": 4.0431,
+          "p95_ms": 5.4303,
+          "p99_ms": 5.6954
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "v5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.7701532000210136,
+          "cpu_ms_per_frame": 19.140625,
+          "detections": 51,
+          "local_calls": 0.0,
+          "p50_ms": 18.9443,
+          "p95_ms": 21.0556,
+          "p99_ms": 21.8352
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.7708942999597639,
+          "cpu_ms_per_frame": 19.140625,
+          "detections": 49,
+          "local_calls": 0.0,
+          "p50_ms": 19.0638,
+          "p95_ms": 20.9177,
+          "p99_ms": 21.4214
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "slim",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.5525238001719117,
+          "cpu_ms_per_frame": 13.671875,
+          "detections": 51,
+          "local_calls": 0.0,
+          "p50_ms": 13.7082,
+          "p95_ms": 14.4269,
+          "p99_ms": 15.2976
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.5444865000899881,
+          "cpu_ms_per_frame": 13.671875,
+          "detections": 50,
+          "local_calls": 0.0,
+          "p50_ms": 13.6362,
+          "p95_ms": 14.0672,
+          "p99_ms": 14.3541
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "m26",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 16.33994109998457,
+          "cpu_ms_per_frame": 407.8125,
+          "detections": 30,
+          "local_calls": 0.0,
+          "p50_ms": 406.7393,
+          "p95_ms": 417.7766,
+          "p99_ms": 434.5459
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 16.35757049988024,
+          "cpu_ms_per_frame": 407.03125,
+          "detections": 43,
+          "local_calls": 0.0,
+          "p50_ms": 407.5177,
+          "p95_ms": 419.586,
+          "p99_ms": 421.8487
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "n26",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.618130899965763,
+          "cpu_ms_per_frame": 39.84375,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 40.344,
+          "p95_ms": 41.6705,
+          "p99_ms": 42.0025
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.5964320998173207,
+          "cpu_ms_per_frame": 39.453125,
+          "detections": 42,
+          "local_calls": 0.0,
+          "p50_ms": 39.36,
+          "p95_ms": 44.1327,
+          "p99_ms": 47.8869
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "w75",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.0640194001607597,
+          "cpu_ms_per_frame": 26.5625,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 26.4669,
+          "p95_ms": 27.3008,
+          "p99_ms": 27.4673
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.0641671000048518,
+          "cpu_ms_per_frame": 26.5625,
+          "detections": 35,
+          "local_calls": 0.0,
+          "p50_ms": 26.5895,
+          "p95_ms": 27.2173,
+          "p99_ms": 27.8715
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "a_w75",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 1.029304799856618,
+          "cpu_ms_per_frame": 25.78125,
+          "detections": 19,
+          "local_calls": 0.0,
+          "p50_ms": 25.4678,
+          "p95_ms": 26.7928,
+          "p99_ms": 28.0001
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 1.0020765999797732,
+          "cpu_ms_per_frame": 25.0,
+          "detections": 35,
+          "local_calls": 0.0,
+          "p50_ms": 25.0632,
+          "p95_ms": 25.3526,
+          "p99_ms": 25.6518
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "a_5",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.9456935999915004,
+          "cpu_ms_per_frame": 23.046875,
+          "detections": 15,
+          "local_calls": 0.0,
+          "p50_ms": 23.3358,
+          "p95_ms": 24.7067,
+          "p99_ms": 29.3365
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.9215971000958234,
+          "cpu_ms_per_frame": 23.046875,
+          "detections": 33,
+          "local_calls": 0.0,
+          "p50_ms": 23.0124,
+          "p95_ms": 23.5727,
+          "p99_ms": 24.1631
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "a_45",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.9166917998809367,
+          "cpu_ms_per_frame": 22.65625,
+          "detections": 15,
+          "local_calls": 0.0,
+          "p50_ms": 22.5351,
+          "p95_ms": 24.2133,
+          "p99_ms": 26.5378
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.8758281997870654,
+          "cpu_ms_per_frame": 21.875,
+          "detections": 33,
+          "local_calls": 0.0,
+          "p50_ms": 21.8672,
+          "p95_ms": 22.3032,
+          "p99_ms": 22.3337
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "b_fixed",
+      "cams": [
+        {
+          "frames": 40,
+          "elapsed_s": 0.15517939999699593,
+          "cpu_ms_per_frame": 3.90625,
+          "detections": 6,
+          "local_calls": 0.0,
+          "p50_ms": 3.8335,
+          "p95_ms": 4.1451,
+          "p99_ms": 4.6736
+        },
+        {
+          "frames": 40,
+          "elapsed_s": 0.14828619989566505,
+          "cpu_ms_per_frame": 3.90625,
+          "detections": 8,
+          "local_calls": 0.0,
+          "p50_ms": 3.6821,
+          "p95_ms": 3.8704,
+          "p99_ms": 3.9941
+        }
+      ]
+    }
+  ]
+}

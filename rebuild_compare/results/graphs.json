@@ -1,0 +1,670 @@
+{
+  "v5": {
+    "conv_gflops": 1.572454,
+    "conv_weights": 769504,
+    "conv_layers": 61,
+    "input": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "output": [
+      1,
+      25200,
+      22
+    ],
+    "sha256": "494544ab90b601aa9212d95e4c8cdda218a6e015d93b913aac0c96b837cb9d3a",
+    "sha256_bin": "aeae1db78494b631ddc1420a04714608b5dcf8bdf11f360ce503309757b1a7de"
+  },
+  "slim": {
+    "conv_gflops": 1.082957,
+    "conv_weights": 608864,
+    "conv_layers": 61,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      18900,
+      22
+    ],
+    "sha256": "dcdd451dd0ab20b33f68aa20751177e5fcddee23d3a8de1293368b74df9a681f",
+    "sha256_bin": "c37bbb583e1a3cfce3b955aa8590af362d7af3282b560afc4170bd5e853f146a"
+  },
+  "m26": {
+    "conv_gflops": 53.764301,
+    "conv_weights": 21202368,
+    "conv_layers": 121,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      48,
+      6300
+    ],
+    "sha256": "25cf03881af5d0a2da4b1fe104d0f1dc299df01c1d162393abdf427e5aa1615c"
+  },
+  "n26": {
+    "conv_gflops": 4.103885,
+    "conv_weights": 2445168,
+    "conv_layers": 111,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      48,
+      6300
+    ],
+    "sha256": "353ed2caec792e197e57bf8a667a1360c6845c374a7ae52a54488dd577a74e25"
+  },
+  "w75": {
+    "conv_gflops": 2.464042,
+    "conv_weights": 1409760,
+    "conv_layers": 111,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      48,
+      6300
+    ],
+    "sha256": "89a23e422f4539d9ea85f5bd27891c6f02cb2c2beda6025e65de435092c98b46"
+  },
+  "a_45": {
+    "file": "a_45.onnx",
+    "sha256": "0292c85ff78b528d0c15903ab7ca408d587e227b7a000207cfc36b7fc34af328",
+    "params": 888554,
+    "conv_gflops": 1.942358,
+    "conv_weights": 882048,
+    "conv_layers": 89,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      44,
+      6300
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "a_45_port": {
+    "file": "a_45_port.onnx",
+    "sha256": "fbb8724ffe0bba2aed40c5d7a687ceca5cc773a2a2bc09c39f047dc775a7423c",
+    "params": 888554,
+    "conv_gflops": 1.942358,
+    "conv_weights": 882048,
+    "conv_layers": 89,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      25200,
+      22
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "a_5": {
+    "file": "a_5.onnx",
+    "sha256": "1a911244a0891fa437b42ed9931e87711e4b23bc27ae24f1948fab0aed3e3f53",
+    "params": 939434,
+    "conv_gflops": 2.065546,
+    "conv_weights": 933376,
+    "conv_layers": 92,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      44,
+      6300
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "a_5_port": {
+    "file": "a_5_port.onnx",
+    "sha256": "698801ca3509883ad26e50b043d3855c3ac61512d4e800e72413a353331f887f",
+    "params": 939434,
+    "conv_gflops": 2.065546,
+    "conv_weights": 933376,
+    "conv_layers": 92,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      25200,
+      22
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "a_w75": {
+    "file": "a_w75.onnx",
+    "sha256": "79b9a55ff51623f100dec1c7e14744563d823e3a297b29d6b72b567f9851c60f",
+    "params": 1360714,
+    "conv_gflops": 2.318083,
+    "conv_weights": 1354272,
+    "conv_layers": 102,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      44,
+      6300
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "b_detail": {
+    "file": "b_detail.onnx",
+    "sha256": "44d9ff8066bc563d9289fad1e806b5a19606034b676d93d661a67db67d477a3e",
+    "params": 134938,
+    "conv_gflops": 0.277165,
+    "conv_weights": 131392,
+    "conv_layers": 27,
+    "input": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "output": [
+      1,
+      1600,
+      22
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "b_fixed": {
+    "file": "b_fixed.onnx",
+    "sha256": "a548dc3d1cd0fff3690deca30c0017c28c9d71f21cce2961df88f2f850cc837e",
+    "params": 126618,
+    "conv_gflops": 0.25095,
+    "conv_weights": 123200,
+    "conv_layers": 26,
+    "input": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "output": [
+      1,
+      1600,
+      22
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "b_fixed_port": {
+    "file": "b_fixed_port.onnx",
+    "sha256": "076dce74a2e64022de1c4eb4152a291b767c3ace225f20eda4a60f6d31fa4dd5",
+    "params": 126618,
+    "conv_gflops": 0.25095,
+    "conv_weights": 123200,
+    "conv_layers": 26,
+    "input": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "output": [
+      1,
+      25200,
+      22
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "b_sep": {
+    "file": "b_sep.onnx",
+    "sha256": "02991183182390c25b02c6307e77711b102cc216ca0eb9519235f6db6c997c07",
+    "params": 99098,
+    "conv_gflops": 0.488659,
+    "conv_weights": 95680,
+    "conv_layers": 27,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      4800,
+      22
+    ],
+    "max_delta": 0.0001220703125,
+    "close": true
+  },
+  "b_sep_port": {
+    "file": "b_sep_port.onnx",
+    "sha256": "05ed541dabcab2b8de5553ba63878346439923637dd429c591bc56767781a5c0",
+    "params": 99098,
+    "conv_gflops": 0.488659,
+    "conv_weights": 95680,
+    "conv_layers": 27,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      25200,
+      22
+    ],
+    "max_delta": 0.0001220703125,
+    "close": true
+  },
+  "b_stale": {
+    "file": "b_stale.onnx",
+    "sha256": "6b40ab6a60a1af29f1fba0fd2dafb646dd88855ca5a213827f2fe5bba5c4954e",
+    "params": 126618,
+    "conv_gflops": 0.25095,
+    "conv_weights": 123200,
+    "conv_layers": 26,
+    "input": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "output": [
+      1,
+      1600,
+      22
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "b_wide": {
+    "file": "b_wide.onnx",
+    "sha256": "6ef17fa2dd3f0f803ab7cb3d80b8dca43912b76d84da5986738a223d8387b07f",
+    "params": 126618,
+    "conv_gflops": 0.752851,
+    "conv_weights": 123200,
+    "conv_layers": 26,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      4800,
+      22
+    ],
+    "max_delta": 0.0001220703125,
+    "close": true
+  },
+  "ctx_cls": {
+    "file": "ctx_cls.onnx",
+    "sha256": "82a5146032a0168f2d52bf548cefb4403712d6a4c585193470236f6dcff66c8b",
+    "params": 85669,
+    "conv_gflops": 0.010813,
+    "conv_weights": 82648,
+    "conv_layers": 11,
+    "input": [
+      1,
+      3,
+      64,
+      96
+    ],
+    "output": [
+      1,
+      13
+    ],
+    "max_delta": 2.86102294921875e-06,
+    "close": true
+  },
+  "c_cls": {
+    "file": "c_cls.onnx",
+    "sha256": "29b9319e4d8251c2463bd8b49ffe6a34ab42b5f0c731a65ec2d183e30b22797d",
+    "params": 792493,
+    "conv_gflops": 0.187564,
+    "conv_weights": 756576,
+    "conv_layers": 5,
+    "input": [
+      1,
+      3,
+      64,
+      96
+    ],
+    "output": [
+      1,
+      13
+    ],
+    "max_delta": 1.9073486328125e-06,
+    "close": true
+  },
+  "c_fine": {
+    "file": "c_fine.onnx",
+    "sha256": "c94fe4e0069a0bdea1ea82f2e2f537339f9570cd02b958dc19dc1a48b60ba5c5",
+    "params": 22572,
+    "conv_gflops": 0.006324,
+    "conv_weights": 21352,
+    "conv_layers": 16,
+    "input": [
+      1,
+      3,
+      64,
+      64
+    ],
+    "output": [
+      1,
+      8
+    ],
+    "max_delta": 4.172325134277344e-07,
+    "close": true
+  },
+  "c_fixed": {
+    "file": "c_fixed.onnx",
+    "sha256": "8648267e9eeb4af9132157939182d39c5bc789e65b4d83de30326c5910ec78c7",
+    "params": 791848,
+    "conv_gflops": 0.500171,
+    "conv_weights": 756576,
+    "conv_layers": 5,
+    "input": [
+      1,
+      3,
+      128,
+      128
+    ],
+    "output": [
+      1,
+      8
+    ],
+    "max_delta": 5.960464477539063e-08,
+    "close": true
+  },
+  "c_old": {
+    "file": "c_old.onnx",
+    "sha256": "7023708ed08cbc5ef9139bc3cd34483014f16f738c7e45725af80c2ba2a2cd9b",
+    "params": 791848,
+    "conv_gflops": 0.500171,
+    "conv_weights": 756576,
+    "conv_layers": 5,
+    "input": [
+      1,
+      3,
+      128,
+      128
+    ],
+    "output": [
+      1,
+      8
+    ],
+    "max_delta": 5.960464477539063e-08,
+    "close": true
+  },
+  "c_proposal": {
+    "file": "c_proposal.onnx",
+    "sha256": "a4ecc514c6fc1043bb5303e9d08d655af5d0e6541f71bb347dee2308e84bfbe4",
+    "params": 444451,
+    "conv_gflops": 1.506017,
+    "conv_weights": 443040,
+    "conv_layers": 14,
+    "input": [
+      1,
+      4,
+      256,
+      256
+    ],
+    "output": [
+      1,
+      3,
+      64,
+      64
+    ],
+    "max_delta": 5.4836273193359375e-06,
+    "close": true
+  },
+  "c_spatial": {
+    "file": "c_spatial.onnx",
+    "sha256": "e0b10f9312c15af64a0a1662ae3558b80a7278e0cf800c21d610e27edbd3c6fa",
+    "params": 22572,
+    "conv_gflops": 0.006324,
+    "conv_weights": 21352,
+    "conv_layers": 16,
+    "input": [
+      1,
+      3,
+      64,
+      64
+    ],
+    "output": [
+      1,
+      8
+    ],
+    "max_delta": 4.172325134277344e-07,
+    "close": true
+  },
+  "d_320": {
+    "file": "d_320.onnx",
+    "sha256": "1d90f2d40bf1271617a09a53c6d75097838a00486acd647bcedf8cddff3bd1e9",
+    "params": 50978,
+    "conv_gflops": 0.075077,
+    "conv_weights": 48400,
+    "conv_layers": 32,
+    "input": [
+      1,
+      3,
+      240,
+      320
+    ],
+    "output": [
+      1,
+      6300,
+      22
+    ],
+    "max_delta": 3.814697265625e-05,
+    "close": true
+  },
+  "d_320_port": {
+    "file": "d_320_port.onnx",
+    "sha256": "1cec3ec32296b6d4ccc5c4780accc8c03b5ac5ac80796ec54f22e9a6b5f10942",
+    "params": 50978,
+    "conv_gflops": 0.075077,
+    "conv_weights": 48400,
+    "conv_layers": 32,
+    "input": [
+      1,
+      3,
+      240,
+      320
+    ],
+    "output": [
+      1,
+      25200,
+      22
+    ],
+    "max_delta": 3.814697265625e-05,
+    "close": true
+  },
+  "d_640": {
+    "file": "d_640.onnx",
+    "sha256": "4466be4ebbd37665d390848febd61adb90b0380695ca6fe35af0446a56566d32",
+    "params": 50978,
+    "conv_gflops": 0.300307,
+    "conv_weights": 48400,
+    "conv_layers": 32,
+    "input": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "output": [
+      1,
+      25200,
+      22
+    ],
+    "max_delta": 6.103515625e-05,
+    "close": true
+  },
+  "flip_cls": {
+    "file": "flip_cls.onnx",
+    "sha256": "d1803c40407520f17b840e826cdfceecd84277792dec2f0ec249c10cf6ee3a49",
+    "params": 85669,
+    "conv_gflops": 0.010813,
+    "conv_weights": 82648,
+    "conv_layers": 11,
+    "input": [
+      1,
+      3,
+      64,
+      96
+    ],
+    "output": [
+      1,
+      13
+    ],
+    "max_delta": 4.76837158203125e-06,
+    "close": true
+  },
+  "reb_cls": {
+    "file": "reb_cls.onnx",
+    "sha256": "929b5ee0d9bcb945d2c236d6c654d20b98ac0bea18dc918f8f4f26f44261b5cc",
+    "params": 85669,
+    "conv_gflops": 0.010813,
+    "conv_weights": 82648,
+    "conv_layers": 11,
+    "input": [
+      1,
+      3,
+      64,
+      96
+    ],
+    "output": [
+      1,
+      13
+    ],
+    "max_delta": 1.9073486328125e-06,
+    "close": true
+  },
+  "shape_cls": {
+    "file": "shape_cls.onnx",
+    "sha256": "320e54b2e8d47ac11273c2b9071607f1cb99fa51e1edc43e8560f5038adca35e",
+    "params": 85669,
+    "conv_gflops": 0.010813,
+    "conv_weights": 82648,
+    "conv_layers": 11,
+    "input": [
+      1,
+      3,
+      64,
+      96
+    ],
+    "output": [
+      1,
+      13
+    ],
+    "max_delta": 3.5762786865234375e-06,
+    "close": true
+  },
+  "t_cls": {
+    "file": "t_cls.onnx",
+    "sha256": "71d9c4885a33f3cbced0e55debfe3e26d6b146fab087b1dce140cd9e4c66ed39",
+    "params": 85669,
+    "conv_gflops": 0.010813,
+    "conv_weights": 82648,
+    "conv_layers": 11,
+    "input": [
+      1,
+      3,
+      64,
+      96
+    ],
+    "output": [
+      1,
+      13
+    ],
+    "max_delta": 2.205371856689453e-06,
+    "close": true
+  },
+  "t_prop": {
+    "file": "t_prop.onnx",
+    "sha256": "70e57bf069a0c7c53da29c87cfb413d0b7b2fef7a74973f0bc5e1e66baba823e",
+    "params": 59797,
+    "conv_gflops": 0.185115,
+    "conv_weights": 57880,
+    "conv_layers": 21,
+    "input": [
+      1,
+      4,
+      256,
+      256
+    ],
+    "output": [
+      1,
+      5,
+      64,
+      64
+    ],
+    "max_delta": 1.621246337890625e-05,
+    "close": true
+  },
+  "u_prop": {
+    "file": "u_prop.onnx",
+    "sha256": "5318f2a99f94746c45eb5f666b612591c07b0f14846be1312183cfe46f1ec765",
+    "params": 59689,
+    "conv_gflops": 0.212784,
+    "conv_weights": 57772,
+    "conv_layers": 21,
+    "input": [
+      1,
+      3,
+      240,
+      320
+    ],
+    "output": [
+      1,
+      5,
+      60,
+      80
+    ],
+    "max_delta": 9.5367431640625e-06,
+    "close": true
+  }
+}

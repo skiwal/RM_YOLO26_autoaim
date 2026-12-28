@@ -1,0 +1,279 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13600K",
+  "threshold": 0.25,
+  "n": 60,
+  "rows": [
+    {
+      "camera": "main",
+      "tag": "c_k5",
+      "mean": {
+        "total_ms": 66.38869,
+        "prep_ms": 53.06306,
+        "prop_ms": 10.7557,
+        "corn_ms": 0.33654,
+        "cls_ms": 1.6572,
+        "other_ms": 0.57619,
+        "jobs": 1.06667,
+        "found": 0.96667
+      },
+      "p50": {
+        "total_ms": 63.875,
+        "prep_ms": 50.5781,
+        "prop_ms": 10.5097,
+        "corn_ms": 0.3135,
+        "cls_ms": 1.512,
+        "other_ms": 0.56875,
+        "jobs": 1.0,
+        "found": 1.0
+      },
+      "p95": {
+        "total_ms": 80.41608,
+        "prep_ms": 67.40685,
+        "prop_ms": 11.58687,
+        "corn_ms": 0.78328,
+        "cls_ms": 3.61319,
+        "other_ms": 1.02535,
+        "jobs": 2.0,
+        "found": 2.0
+      }
+    },
+    {
+      "camera": "main",
+      "tag": "t_k5",
+      "mean": {
+        "total_ms": 5.05305,
+        "prep_ms": 1.35315,
+        "prop_ms": 2.4682,
+        "corn_ms": 0.34844,
+        "cls_ms": 0.328,
+        "other_ms": 0.55526,
+        "jobs": 1.3,
+        "found": 1.06667
+      },
+      "p50": {
+        "total_ms": 5.05395,
+        "prep_ms": 1.3236,
+        "prop_ms": 2.4545,
+        "corn_ms": 0.3124,
+        "cls_ms": 0.27845,
+        "other_ms": 0.55055,
+        "jobs": 1.0,
+        "found": 1.0
+      },
+      "p95": {
+        "total_ms": 6.09525,
+        "prep_ms": 1.55751,
+        "prop_ms": 2.63184,
+        "corn_ms": 0.66103,
+        "cls_ms": 0.64179,
+        "other_ms": 0.87877,
+        "jobs": 3.0,
+        "found": 3.0
+      }
+    },
+    {
+      "camera": "main",
+      "tag": "t_ctx_k5",
+      "mean": {
+        "total_ms": 4.88935,
+        "prep_ms": 1.33232,
+        "prop_ms": 2.38044,
+        "corn_ms": 0.32975,
+        "cls_ms": 0.31663,
+        "other_ms": 0.53022,
+        "jobs": 1.3,
+        "found": 1.03333
+      },
+      "p50": {
+        "total_ms": 4.82255,
+        "prep_ms": 1.2852,
+        "prop_ms": 2.36715,
+        "corn_ms": 0.28895,
+        "cls_ms": 0.2632,
+        "other_ms": 0.5146,
+        "jobs": 1.0,
+        "found": 1.0
+      },
+      "p95": {
+        "total_ms": 6.0216,
+        "prep_ms": 1.50484,
+        "prop_ms": 2.50989,
+        "corn_ms": 0.66414,
+        "cls_ms": 0.65354,
+        "other_ms": 0.86149,
+        "jobs": 3.0,
+        "found": 3.0
+      }
+    },
+    {
+      "camera": "main",
+      "tag": "q_u_shape_fine_g25_k5",
+      "mean": {
+        "total_ms": 4.64762,
+        "prep_ms": 0.34492,
+        "prop_ms": 2.50989,
+        "corn_ms": 0.44083,
+        "cls_ms": 0.43872,
+        "other_ms": 0.91326,
+        "jobs": 2.13333,
+        "found": 1.0
+      },
+      "p50": {
+        "total_ms": 4.6299,
+        "prep_ms": 0.3243,
+        "prop_ms": 2.4899,
+        "corn_ms": 0.4388,
+        "cls_ms": 0.42775,
+        "other_ms": 0.90665,
+        "jobs": 2.0,
+        "found": 1.0
+      },
+      "p95": {
+        "total_ms": 6.38286,
+        "prep_ms": 0.42701,
+        "prop_ms": 2.63638,
+        "corn_ms": 0.94123,
+        "cls_ms": 0.95736,
+        "other_ms": 1.73274,
+        "jobs": 5.0,
+        "found": 4.0
+      }
+    },
+    {
+      "camera": "omni",
+      "tag": "c_k5",
+      "mean": {
+        "total_ms": 22.36843,
+        "prep_ms": 9.65117,
+        "prop_ms": 10.5259,
+        "corn_ms": 0.28452,
+        "cls_ms": 1.40318,
+        "other_ms": 0.50367,
+        "jobs": 0.93333,
+        "found": 0.93333
+      },
+      "p50": {
+        "total_ms": 22.2257,
+        "prep_ms": 9.3848,
+        "prop_ms": 10.47,
+        "corn_ms": 0.29675,
+        "cls_ms": 1.48355,
+        "other_ms": 0.52625,
+        "jobs": 1.0,
+        "found": 1.0
+      },
+      "p95": {
+        "total_ms": 24.65106,
+        "prep_ms": 11.42331,
+        "prop_ms": 10.91092,
+        "corn_ms": 0.52624,
+        "cls_ms": 2.84609,
+        "other_ms": 0.74592,
+        "jobs": 2.0,
+        "found": 2.0
+      }
+    },
+    {
+      "camera": "omni",
+      "tag": "t_k5",
+      "mean": {
+        "total_ms": 4.49445,
+        "prep_ms": 1.20113,
+        "prop_ms": 2.31699,
+        "corn_ms": 0.26402,
+        "cls_ms": 0.26472,
+        "other_ms": 0.44759,
+        "jobs": 1.03333,
+        "found": 1.03333
+      },
+      "p50": {
+        "total_ms": 4.4903,
+        "prep_ms": 1.1737,
+        "prop_ms": 2.2991,
+        "corn_ms": 0.26225,
+        "cls_ms": 0.25225,
+        "other_ms": 0.4475,
+        "jobs": 1.0,
+        "found": 1.0
+      },
+      "p95": {
+        "total_ms": 5.16786,
+        "prep_ms": 1.36139,
+        "prop_ms": 2.46338,
+        "corn_ms": 0.46009,
+        "cls_ms": 0.48093,
+        "other_ms": 0.65061,
+        "jobs": 2.0,
+        "found": 2.0
+      }
+    },
+    {
+      "camera": "omni",
+      "tag": "t_ctx_k5",
+      "mean": {
+        "total_ms": 4.8296,
+        "prep_ms": 1.28177,
+        "prop_ms": 2.45548,
+        "corn_ms": 0.30298,
+        "cls_ms": 0.27784,
+        "other_ms": 0.51152,
+        "jobs": 1.03333,
+        "found": 1.03333
+      },
+      "p50": {
+        "total_ms": 4.7743,
+        "prep_ms": 1.2337,
+        "prop_ms": 2.4328,
+        "corn_ms": 0.29495,
+        "cls_ms": 0.26515,
+        "other_ms": 0.5186,
+        "jobs": 1.0,
+        "found": 1.0
+      },
+      "p95": {
+        "total_ms": 5.49656,
+        "prep_ms": 1.519,
+        "prop_ms": 2.56298,
+        "corn_ms": 0.50075,
+        "cls_ms": 0.47984,
+        "other_ms": 0.71632,
+        "jobs": 2.0,
+        "found": 2.0
+      }
+    },
+    {
+      "camera": "omni",
+      "tag": "q_u_shape_fine_g25_k5",
+      "mean": {
+        "total_ms": 4.28733,
+        "prep_ms": 0.21305,
+        "prop_ms": 2.65771,
+        "corn_ms": 0.34309,
+        "cls_ms": 0.33202,
+        "other_ms": 0.74146,
+        "jobs": 1.43333,
+        "found": 1.1
+      },
+      "p50": {
+        "total_ms": 3.92435,
+        "prep_ms": 0.2017,
+        "prop_ms": 2.522,
+        "corn_ms": 0.26695,
+        "cls_ms": 0.24715,
+        "other_ms": 0.65215,
+        "jobs": 1.0,
+        "found": 1.0
+      },
+      "p95": {
+        "total_ms": 5.33743,
+        "prep_ms": 0.27823,
+        "prop_ms": 2.68216,
+        "corn_ms": 0.65205,
+        "cls_ms": 0.64688,
+        "other_ms": 1.22074,
+        "jobs": 3.0,
+        "found": 2.0
+      }
+    }
+  ]
+}

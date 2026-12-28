@@ -1,0 +1,30 @@
+{
+  "val": {
+    "frames": 607,
+    "instances": 1039,
+    "before_blank": 1007,
+    "after_blank": 0,
+    "before_std_median": 0.0,
+    "after_std_median": 69.39207343599706,
+    "fully_visible_after_augmentation": 980,
+    "center_error_p50_p95": [
+      10.453347119324977,
+      23.817263448924493
+    ],
+    "center_misses": 712
+  },
+  "train": {
+    "frames": 966,
+    "instances": 1613,
+    "before_blank": 1539,
+    "after_blank": 0,
+    "before_std_median": 0.0,
+    "after_std_median": 59.76060381603709,
+    "fully_visible_after_augmentation": 1526,
+    "center_error_p50_p95": [
+      11.40383624051466,
+      23.537921087149524
+    ],
+    "center_misses": 1083
+  }
+}

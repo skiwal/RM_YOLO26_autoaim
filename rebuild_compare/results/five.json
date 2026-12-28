@@ -1,0 +1,1604 @@
+{
+  "machine": "AMD64",
+  "os": "Windows",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13600K",
+  "ov": "2024.6.0-17404-4c0f47d2335-releases/2024/6",
+  "cv": "4.10.0",
+  "images": [
+    [
+      1080,
+      1440
+    ],
+    [
+      480,
+      640
+    ]
+  ],
+  "settings": {
+    "main": "runs/p34/native/mixed_armor_1440/images/val",
+    "omni": "runs/p34/native/mixed_armor_640/images/val",
+    "v5": "work/reference/yolov5.xml",
+    "reference_dir": null,
+    "team": true,
+    "power_uw": null,
+    "temp_mc": null,
+    "models": [
+      "v5",
+      "slim",
+      "v5__q_u_shape_fine_g25_k5",
+      "slim__q_u_shape_fine_g25_k5",
+      "q_u_shape_fine_g25_k5"
+    ],
+    "mode": "five",
+    "rounds": 3,
+    "images": 48,
+    "iters": 60,
+    "seconds": 12.0,
+    "threshold": 0.7,
+    "zoom": 1.0,
+    "threads": 1,
+    "out": "five.json"
+  },
+  "runs": [
+    {
+      "round": 1,
+      "tag": "v5",
+      "elapsed_s": 12.000338499899954,
+      "cpu_seconds": 29.546875,
+      "cores": 2.4622,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 105,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 28.1583,
+            "p95_ms": 37.6126,
+            "p99_ms": 41.0046
+          },
+          "age": {
+            "p50_ms": 30.6319,
+            "p95_ms": 39.1248,
+            "p99_ms": 44.9703
+          },
+          "fps": 29.999
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 31.1694,
+            "p95_ms": 37.1768,
+            "p99_ms": 40.8672
+          },
+          "age": {
+            "p50_ms": 31.7703,
+            "p95_ms": 37.8626,
+            "p99_ms": 41.735
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 31.3269,
+            "p95_ms": 38.034,
+            "p99_ms": 45.2735
+          },
+          "age": {
+            "p50_ms": 32.0335,
+            "p95_ms": 38.3452,
+            "p99_ms": 46.3393
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 30.9683,
+            "p95_ms": 36.9068,
+            "p99_ms": 44.0758
+          },
+          "age": {
+            "p50_ms": 31.544,
+            "p95_ms": 37.7251,
+            "p99_ms": 44.9893
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 30.1467,
+            "p95_ms": 38.9034,
+            "p99_ms": 44.0753
+          },
+          "age": {
+            "p50_ms": 30.8678,
+            "p95_ms": 39.4698,
+            "p99_ms": 44.7489
+          },
+          "fps": 15.0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "slim",
+      "elapsed_s": 12.00006250012666,
+      "cpu_seconds": 19.96875,
+      "cores": 1.6641,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 3,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 18.3527,
+            "p95_ms": 30.0773,
+            "p99_ms": 32.1588
+          },
+          "age": {
+            "p50_ms": 18.9885,
+            "p95_ms": 30.7201,
+            "p99_ms": 32.8121
+          },
+          "fps": 30.0
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 21.1548,
+            "p95_ms": 27.5373,
+            "p99_ms": 30.8319
+          },
+          "age": {
+            "p50_ms": 21.6336,
+            "p95_ms": 28.2106,
+            "p99_ms": 31.5681
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 21.3569,
+            "p95_ms": 28.1307,
+            "p99_ms": 30.6768
+          },
+          "age": {
+            "p50_ms": 21.8876,
+            "p95_ms": 28.7288,
+            "p99_ms": 30.9829
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.9175,
+            "p95_ms": 28.9747,
+            "p99_ms": 32.091
+          },
+          "age": {
+            "p50_ms": 21.579,
+            "p95_ms": 29.8442,
+            "p99_ms": 32.9522
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 21.0976,
+            "p95_ms": 29.3703,
+            "p99_ms": 32.1257
+          },
+          "age": {
+            "p50_ms": 21.6906,
+            "p95_ms": 30.1531,
+            "p99_ms": 32.8969
+          },
+          "fps": 15.0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "v5__q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.000861400039867,
+      "cpu_seconds": 12.265625,
+      "cores": 1.0221,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 5,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.4818,
+            "p95_ms": 23.353,
+            "p99_ms": 30.0766
+          },
+          "age": {
+            "p50_ms": 21.031,
+            "p95_ms": 24.0127,
+            "p99_ms": 37.7052
+          },
+          "fps": 29.998
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.8914,
+            "p95_ms": 13.3593,
+            "p99_ms": 15.1301
+          },
+          "age": {
+            "p50_ms": 10.4786,
+            "p95_ms": 14.2222,
+            "p99_ms": 15.8733
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 9.9097,
+            "p95_ms": 13.7415,
+            "p99_ms": 15.684
+          },
+          "age": {
+            "p50_ms": 10.4303,
+            "p95_ms": 14.4128,
+            "p99_ms": 16.4073
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.952,
+            "p95_ms": 13.4518,
+            "p99_ms": 16.3078
+          },
+          "age": {
+            "p50_ms": 10.5248,
+            "p95_ms": 13.978,
+            "p99_ms": 16.9305
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 9.9206,
+            "p95_ms": 13.4264,
+            "p99_ms": 16.1838
+          },
+          "age": {
+            "p50_ms": 10.5147,
+            "p95_ms": 14.3337,
+            "p99_ms": 16.7758
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "slim__q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.000948600005358,
+      "cpu_seconds": 10.078125,
+      "cores": 0.8398,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 15.3104,
+            "p95_ms": 17.9305,
+            "p99_ms": 20.3273
+          },
+          "age": {
+            "p50_ms": 15.8497,
+            "p95_ms": 18.8351,
+            "p99_ms": 21.0767
+          },
+          "fps": 29.998
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.294,
+            "p95_ms": 12.548,
+            "p99_ms": 14.7412
+          },
+          "age": {
+            "p50_ms": 9.7819,
+            "p95_ms": 13.344,
+            "p99_ms": 15.715
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 9.4526,
+            "p95_ms": 12.2256,
+            "p99_ms": 14.6512
+          },
+          "age": {
+            "p50_ms": 9.9533,
+            "p95_ms": 13.0517,
+            "p99_ms": 15.0713
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.2389,
+            "p95_ms": 12.7515,
+            "p99_ms": 14.7397
+          },
+          "age": {
+            "p50_ms": 9.8743,
+            "p95_ms": 13.5358,
+            "p99_ms": 15.3948
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 9.2856,
+            "p95_ms": 12.7536,
+            "p99_ms": 15.2496
+          },
+          "age": {
+            "p50_ms": 9.6593,
+            "p95_ms": 13.2623,
+            "p99_ms": 15.9858
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "tag": "q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.000441600102931,
+      "cpu_seconds": 6.734375,
+      "cores": 0.5612,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 2.1278,
+          "service": {
+            "p50_ms": 8.2806,
+            "p95_ms": 13.7852,
+            "p99_ms": 17.1867
+          },
+          "age": {
+            "p50_ms": 8.7359,
+            "p95_ms": 14.5231,
+            "p99_ms": 17.6107
+          },
+          "fps": 29.999
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 10.3072,
+            "p95_ms": 14.0752,
+            "p99_ms": 14.8619
+          },
+          "age": {
+            "p50_ms": 10.7572,
+            "p95_ms": 14.5083,
+            "p99_ms": 15.9351
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 10.5069,
+            "p95_ms": 13.3707,
+            "p99_ms": 14.5927
+          },
+          "age": {
+            "p50_ms": 10.992,
+            "p95_ms": 14.2926,
+            "p99_ms": 15.3083
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 10.5803,
+            "p95_ms": 13.9562,
+            "p99_ms": 15.3365
+          },
+          "age": {
+            "p50_ms": 11.1999,
+            "p95_ms": 14.301,
+            "p99_ms": 15.9012
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 10.3689,
+            "p95_ms": 13.9537,
+            "p99_ms": 15.6567
+          },
+          "age": {
+            "p50_ms": 11.0308,
+            "p95_ms": 14.7494,
+            "p99_ms": 16.2088
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.000337700126693,
+      "cpu_seconds": 7.21875,
+      "cores": 0.6015,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 2.1278,
+          "service": {
+            "p50_ms": 8.0401,
+            "p95_ms": 13.4103,
+            "p99_ms": 14.6222
+          },
+          "age": {
+            "p50_ms": 8.7106,
+            "p95_ms": 13.9788,
+            "p99_ms": 15.228
+          },
+          "fps": 29.999
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 10.0376,
+            "p95_ms": 13.822,
+            "p99_ms": 15.2051
+          },
+          "age": {
+            "p50_ms": 10.6754,
+            "p95_ms": 14.5004,
+            "p99_ms": 15.7337
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 10.2106,
+            "p95_ms": 13.6052,
+            "p99_ms": 15.1332
+          },
+          "age": {
+            "p50_ms": 10.7983,
+            "p95_ms": 14.3164,
+            "p99_ms": 15.9114
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 10.1952,
+            "p95_ms": 13.4118,
+            "p99_ms": 15.4366
+          },
+          "age": {
+            "p50_ms": 10.7976,
+            "p95_ms": 13.947,
+            "p99_ms": 16.2834
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 9.9594,
+            "p95_ms": 13.5222,
+            "p99_ms": 15.9959
+          },
+          "age": {
+            "p50_ms": 10.6092,
+            "p95_ms": 14.1578,
+            "p99_ms": 16.7977
+          },
+          "fps": 15.0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "slim__q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.00032820017077,
+      "cpu_seconds": 9.96875,
+      "cores": 0.8307,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 15.1916,
+            "p95_ms": 18.5033,
+            "p99_ms": 20.6849
+          },
+          "age": {
+            "p50_ms": 15.8287,
+            "p95_ms": 18.9748,
+            "p99_ms": 21.3618
+          },
+          "fps": 29.999
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.8035,
+            "p95_ms": 12.4283,
+            "p99_ms": 13.4328
+          },
+          "age": {
+            "p50_ms": 10.3196,
+            "p95_ms": 12.8301,
+            "p99_ms": 14.1878
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 9.5232,
+            "p95_ms": 12.5297,
+            "p99_ms": 14.0173
+          },
+          "age": {
+            "p50_ms": 10.0194,
+            "p95_ms": 13.2535,
+            "p99_ms": 14.7322
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.4968,
+            "p95_ms": 12.4182,
+            "p99_ms": 14.3781
+          },
+          "age": {
+            "p50_ms": 10.2019,
+            "p95_ms": 13.1732,
+            "p99_ms": 14.808
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 9.5939,
+            "p95_ms": 12.1759,
+            "p99_ms": 13.8862
+          },
+          "age": {
+            "p50_ms": 10.3313,
+            "p95_ms": 12.7417,
+            "p99_ms": 14.2564
+          },
+          "fps": 15.0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "v5__q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.000167599879205,
+      "cpu_seconds": 12.359375,
+      "cores": 1.0299,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 2,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.5381,
+            "p95_ms": 23.5116,
+            "p99_ms": 30.8201
+          },
+          "age": {
+            "p50_ms": 21.1264,
+            "p95_ms": 24.0856,
+            "p99_ms": 31.5847
+          },
+          "fps": 30.0
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 10.222,
+            "p95_ms": 13.2122,
+            "p99_ms": 16.1815
+          },
+          "age": {
+            "p50_ms": 10.8278,
+            "p95_ms": 14.2045,
+            "p99_ms": 16.9484
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 10.3811,
+            "p95_ms": 13.5289,
+            "p99_ms": 16.2677
+          },
+          "age": {
+            "p50_ms": 10.9732,
+            "p95_ms": 14.3504,
+            "p99_ms": 17.0848
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 10.3346,
+            "p95_ms": 13.6972,
+            "p99_ms": 18.268
+          },
+          "age": {
+            "p50_ms": 10.9497,
+            "p95_ms": 14.6456,
+            "p99_ms": 18.8062
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 10.2932,
+            "p95_ms": 14.19,
+            "p99_ms": 15.2734
+          },
+          "age": {
+            "p50_ms": 11.0177,
+            "p95_ms": 14.7369,
+            "p99_ms": 16.2542
+          },
+          "fps": 15.0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "slim",
+      "elapsed_s": 12.00044810026884,
+      "cpu_seconds": 19.53125,
+      "cores": 1.6275,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 16.6976,
+            "p95_ms": 30.3347,
+            "p99_ms": 31.6146
+          },
+          "age": {
+            "p50_ms": 17.1651,
+            "p95_ms": 30.7771,
+            "p99_ms": 32.5073
+          },
+          "fps": 29.999
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.6881,
+            "p95_ms": 29.4176,
+            "p99_ms": 31.3399
+          },
+          "age": {
+            "p50_ms": 21.2481,
+            "p95_ms": 29.8587,
+            "p99_ms": 31.8761
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.3162,
+            "p95_ms": 27.9888,
+            "p99_ms": 31.575
+          },
+          "age": {
+            "p50_ms": 20.7617,
+            "p95_ms": 28.3477,
+            "p99_ms": 32.2706
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.2989,
+            "p95_ms": 29.5265,
+            "p99_ms": 32.0615
+          },
+          "age": {
+            "p50_ms": 20.8701,
+            "p95_ms": 30.0354,
+            "p99_ms": 32.5265
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.3939,
+            "p95_ms": 27.2588,
+            "p99_ms": 31.0005
+          },
+          "age": {
+            "p50_ms": 21.0226,
+            "p95_ms": 27.5063,
+            "p99_ms": 31.7548
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tag": "v5",
+      "elapsed_s": 12.000650300178677,
+      "cpu_seconds": 28.859375,
+      "cores": 2.4048,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 83,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 25.511,
+            "p95_ms": 36.3199,
+            "p99_ms": 39.971
+          },
+          "age": {
+            "p50_ms": 28.2946,
+            "p95_ms": 37.2522,
+            "p99_ms": 40.6053
+          },
+          "fps": 29.998
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 30.1803,
+            "p95_ms": 35.3612,
+            "p99_ms": 39.5642
+          },
+          "age": {
+            "p50_ms": 30.6158,
+            "p95_ms": 36.0351,
+            "p99_ms": 40.1595
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 30.6453,
+            "p95_ms": 36.0963,
+            "p99_ms": 37.8583
+          },
+          "age": {
+            "p50_ms": 31.26,
+            "p95_ms": 36.6051,
+            "p99_ms": 38.5729
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 30.9222,
+            "p95_ms": 35.9631,
+            "p99_ms": 39.4012
+          },
+          "age": {
+            "p50_ms": 31.3481,
+            "p95_ms": 36.206,
+            "p99_ms": 40.4437
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 30.5038,
+            "p95_ms": 35.0605,
+            "p99_ms": 36.588
+          },
+          "age": {
+            "p50_ms": 31.0702,
+            "p95_ms": 35.7081,
+            "p99_ms": 37.3423
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "v5__q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.000546100083739,
+      "cpu_seconds": 12.046875,
+      "cores": 1.0039,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.364,
+            "p95_ms": 23.2206,
+            "p99_ms": 25.3496
+          },
+          "age": {
+            "p50_ms": 20.816,
+            "p95_ms": 23.787,
+            "p99_ms": 25.7021
+          },
+          "fps": 29.999
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.8602,
+            "p95_ms": 13.5506,
+            "p99_ms": 15.2794
+          },
+          "age": {
+            "p50_ms": 10.4787,
+            "p95_ms": 14.0871,
+            "p99_ms": 15.8375
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 10.1169,
+            "p95_ms": 13.5671,
+            "p99_ms": 15.5653
+          },
+          "age": {
+            "p50_ms": 10.628,
+            "p95_ms": 13.923,
+            "p99_ms": 16.1275
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.9683,
+            "p95_ms": 13.1155,
+            "p99_ms": 15.5279
+          },
+          "age": {
+            "p50_ms": 10.6054,
+            "p95_ms": 13.9201,
+            "p99_ms": 16.5322
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 9.9631,
+            "p95_ms": 13.0498,
+            "p99_ms": 14.3291
+          },
+          "age": {
+            "p50_ms": 10.5869,
+            "p95_ms": 13.6647,
+            "p99_ms": 14.8302
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "slim__q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.000439200084656,
+      "cpu_seconds": 10.46875,
+      "cores": 0.8724,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 15.1656,
+            "p95_ms": 18.843,
+            "p99_ms": 22.3486
+          },
+          "age": {
+            "p50_ms": 15.6978,
+            "p95_ms": 19.1127,
+            "p99_ms": 22.9704
+          },
+          "fps": 29.999
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 10.0236,
+            "p95_ms": 13.1279,
+            "p99_ms": 15.4767
+          },
+          "age": {
+            "p50_ms": 10.5612,
+            "p95_ms": 13.8714,
+            "p99_ms": 16.0922
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 9.9839,
+            "p95_ms": 13.6192,
+            "p99_ms": 17.0823
+          },
+          "age": {
+            "p50_ms": 10.5662,
+            "p95_ms": 14.1634,
+            "p99_ms": 18.0021
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 10.0884,
+            "p95_ms": 14.1881,
+            "p99_ms": 18.2154
+          },
+          "age": {
+            "p50_ms": 10.6462,
+            "p95_ms": 14.8254,
+            "p99_ms": 19.1223
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 10.0852,
+            "p95_ms": 14.2767,
+            "p99_ms": 18.4859
+          },
+          "age": {
+            "p50_ms": 10.5294,
+            "p95_ms": 14.6389,
+            "p99_ms": 19.2227
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "q_u_shape_fine_g25_k5",
+      "elapsed_s": 12.000694500049576,
+      "cpu_seconds": 7.125,
+      "cores": 0.5937,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 2.1278,
+          "service": {
+            "p50_ms": 8.0041,
+            "p95_ms": 13.8274,
+            "p99_ms": 17.4205
+          },
+          "age": {
+            "p50_ms": 8.4345,
+            "p95_ms": 14.5929,
+            "p99_ms": 17.758
+          },
+          "fps": 29.998
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.8793,
+            "p95_ms": 14.5325,
+            "p99_ms": 20.0626
+          },
+          "age": {
+            "p50_ms": 10.3614,
+            "p95_ms": 14.826,
+            "p99_ms": 20.3474
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.8056,
+          "service": {
+            "p50_ms": 9.9118,
+            "p95_ms": 14.0326,
+            "p99_ms": 16.9618
+          },
+          "age": {
+            "p50_ms": 10.4415,
+            "p95_ms": 14.6163,
+            "p99_ms": 17.2403
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7944,
+          "service": {
+            "p50_ms": 9.8707,
+            "p95_ms": 13.9822,
+            "p99_ms": 16.8287
+          },
+          "age": {
+            "p50_ms": 10.4073,
+            "p95_ms": 14.3319,
+            "p99_ms": 17.1257
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 1.7833,
+          "service": {
+            "p50_ms": 9.7571,
+            "p95_ms": 13.5856,
+            "p99_ms": 18.3733
+          },
+          "age": {
+            "p50_ms": 10.2636,
+            "p95_ms": 14.0119,
+            "p99_ms": 18.9448
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "v5",
+      "elapsed_s": 12.000831300159916,
+      "cpu_seconds": 29.6875,
+      "cores": 2.4738,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 358,
+          "dropped": 2,
+          "late": 99,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 27.9477,
+            "p95_ms": 37.8787,
+            "p99_ms": 44.8564
+          },
+          "age": {
+            "p50_ms": 30.3095,
+            "p95_ms": 38.9612,
+            "p99_ms": 50.6713
+          },
+          "fps": 29.831
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 31.5886,
+            "p95_ms": 38.212,
+            "p99_ms": 53.0007
+          },
+          "age": {
+            "p50_ms": 32.2632,
+            "p95_ms": 39.0792,
+            "p99_ms": 53.5372
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 30.7484,
+            "p95_ms": 38.23,
+            "p99_ms": 53.5582
+          },
+          "age": {
+            "p50_ms": 31.2786,
+            "p95_ms": 39.0218,
+            "p99_ms": 53.9459
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 1,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 30.9222,
+            "p95_ms": 36.9959,
+            "p99_ms": 53.9086
+          },
+          "age": {
+            "p50_ms": 31.4981,
+            "p95_ms": 38.0712,
+            "p99_ms": 54.4102
+          },
+          "fps": 14.999
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 31.3939,
+            "p95_ms": 37.5929,
+            "p99_ms": 51.622
+          },
+          "age": {
+            "p50_ms": 31.8455,
+            "p95_ms": 38.2614,
+            "p99_ms": 52.0154
+          },
+          "fps": 14.999
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "tag": "slim",
+      "elapsed_s": 12.00028880010359,
+      "cpu_seconds": 19.875,
+      "cores": 1.6562,
+      "streams": [
+        {
+          "index": 0,
+          "scheduled": 360,
+          "done": 360,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 17.8832,
+            "p95_ms": 30.2975,
+            "p99_ms": 31.187
+          },
+          "age": {
+            "p50_ms": 18.3435,
+            "p95_ms": 31.0563,
+            "p99_ms": 31.6567
+          },
+          "fps": 29.999
+        },
+        {
+          "index": 1,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 19.8746,
+            "p95_ms": 26.5383,
+            "p99_ms": 30.4143
+          },
+          "age": {
+            "p50_ms": 20.4298,
+            "p95_ms": 27.1371,
+            "p99_ms": 31.1849
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 2,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 19.7903,
+            "p95_ms": 24.1148,
+            "p99_ms": 29.9288
+          },
+          "age": {
+            "p50_ms": 20.4038,
+            "p95_ms": 25.1161,
+            "p99_ms": 30.7886
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 3,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.357,
+            "p95_ms": 29.814,
+            "p99_ms": 31.0261
+          },
+          "age": {
+            "p50_ms": 20.8554,
+            "p95_ms": 30.7089,
+            "p99_ms": 31.6414
+          },
+          "fps": 15.0
+        },
+        {
+          "index": 4,
+          "scheduled": 180,
+          "done": 180,
+          "dropped": 0,
+          "late": 0,
+          "local_calls": 0.0,
+          "service": {
+            "p50_ms": 20.4791,
+            "p95_ms": 28.4686,
+            "p99_ms": 31.2005
+          },
+          "age": {
+            "p50_ms": 21.1091,
+            "p95_ms": 29.3736,
+            "p99_ms": 31.7569
+          },
+          "fps": 15.0
+        }
+      ]
+    }
+  ]
+}

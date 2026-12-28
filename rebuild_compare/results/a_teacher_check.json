@@ -1,0 +1,6 @@
+{
+  "file": "w75_kpt_480x640_trained.onnx",
+  "refsha": "b2e9e349bece1a3d8866791f90cc7221207ae2e3babb1bdbe0a84887dffe8e59",
+  "max_error": 6.103515625e-05,
+  "close": true
+}

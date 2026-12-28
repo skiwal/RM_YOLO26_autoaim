@@ -1,0 +1,443 @@
+{
+  "ov_q_ref_b_fixed_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 3.9677047289504035,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 15.14
+  },
+  "ov_q_ref_b_fixed_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 3.4900662251655628,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 4.62
+  },
+  "ov_q_ref_b_fixed_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.47029702970297,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 8.98
+  },
+  "ov_q_ref_b_fixed_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 3.797364085667216,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 7.13
+  },
+  "ov_q_ref_d_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.820069204152249,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 17.66
+  },
+  "ov_q_ref_d_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 3.7858719646799117,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 3.2
+  },
+  "ov_q_ref_d_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 5.0,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 10.04
+  },
+  "ov_q_ref_d_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.598023064250412,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 8.11
+  },
+  "ov_q_t_ctx_k5_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.041522491349481,
+    "p95": 4.0,
+    "max_jobs": 5,
+    "seconds": 13.5
+  },
+  "ov_q_t_ctx_k5_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 1.4856512141280354,
+    "p95": 3.0,
+    "max_jobs": 5,
+    "seconds": 3.85
+  },
+  "ov_q_t_ctx_k5_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.1633663366336635,
+    "p95": 4.0,
+    "max_jobs": 5,
+    "seconds": 8.4
+  },
+  "ov_q_t_ctx_k5_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.1186161449752885,
+    "p95": 4.0,
+    "max_jobs": 5,
+    "seconds": 5.87
+  },
+  "ov_q_u_ctx_k5_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.0011534025374855,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 15.66
+  },
+  "ov_q_u_ctx_k5_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.6909492273730686,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 3.89
+  },
+  "ov_q_u_ctx_k5_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.28960396039604,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 8.96
+  },
+  "ov_q_u_ctx_k5_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 3.3640856672158157,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 6.57
+  },
+  "ov_q_u_flip_k5_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.0011534025374855,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 13.41
+  },
+  "ov_q_u_flip_k5_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.6909492273730686,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 3.51
+  },
+  "ov_q_u_flip_k5_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.28960396039604,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 8.07
+  },
+  "ov_q_u_flip_k5_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 3.3640856672158157,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 5.9
+  },
+  "ov_q_u_shape_fine_g25_k5_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.1833910034602075,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 12.53
+  },
+  "ov_q_u_shape_fine_g25_k5_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 1.6048565121412803,
+    "p95": 3.0,
+    "max_jobs": 5,
+    "seconds": 3.61
+  },
+  "ov_q_u_shape_fine_g25_k5_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.131188118811881,
+    "p95": 3.0,
+    "max_jobs": 4,
+    "seconds": 7.2
+  },
+  "ov_q_u_shape_fine_g25_k5_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.454695222405272,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 5.34
+  },
+  "ov_q_u_shape_fine_k5_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.0011534025374855,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 13.3
+  },
+  "ov_q_u_shape_fine_k5_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.6909492273730686,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 3.48
+  },
+  "ov_q_u_shape_fine_k5_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.28960396039604,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 7.83
+  },
+  "ov_q_u_shape_fine_k5_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 3.3640856672158157,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 5.78
+  },
+  "ov_q_u_shape_g25_k5_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.1833910034602075,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 12.6
+  },
+  "ov_q_u_shape_g25_k5_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 1.6048565121412803,
+    "p95": 3.0,
+    "max_jobs": 5,
+    "seconds": 3.18
+  },
+  "ov_q_u_shape_g25_k5_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.131188118811881,
+    "p95": 3.0,
+    "max_jobs": 4,
+    "seconds": 7.21
+  },
+  "ov_q_u_shape_g25_k5_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.454695222405272,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 5.46
+  },
+  "ov_q_u_shape_k5_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.0011534025374855,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 13.31
+  },
+  "ov_q_u_shape_k5_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 2.6909492273730686,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 3.68
+  },
+  "ov_q_u_shape_k5_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 4.28960396039604,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 7.89
+  },
+  "ov_q_u_shape_k5_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 3.3640856672158157,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 5.9
+  },
+  "ov_slim_25_mixed_armor_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 21.89
+  },
+  "ov_slim_25_mixed_armor_640": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 8.45
+  },
+  "ov_slim_25_qdu_damo_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 11.22
+  },
+  "ov_slim_25_val": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 11.39
+  },
+  "ov_t_ctx_k5_25_mixed_armor_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.251441753171857,
+    "p95": 3.0,
+    "max_jobs": 5,
+    "seconds": 12.77
+  },
+  "ov_t_ctx_k5_25_mixed_armor_640": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.1788079470198676,
+    "p95": 2.0,
+    "max_jobs": 4,
+    "seconds": 3.46
+  },
+  "ov_t_ctx_k5_25_qdu_damo_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.702970297029703,
+    "p95": 3.0,
+    "max_jobs": 4,
+    "seconds": 8.22
+  },
+  "ov_t_ctx_k5_25_val": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.812191103789127,
+    "p95": 4.0,
+    "max_jobs": 5,
+    "seconds": 5.8
+  },
+  "ov_t_k5_25_mixed_armor_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.251441753171857,
+    "p95": 3.0,
+    "max_jobs": 5,
+    "seconds": 12.92
+  },
+  "ov_t_k5_25_mixed_armor_640": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.1788079470198676,
+    "p95": 2.0,
+    "max_jobs": 4,
+    "seconds": 3.53
+  },
+  "ov_t_k5_25_qdu_damo_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.702970297029703,
+    "p95": 3.0,
+    "max_jobs": 4,
+    "seconds": 7.96
+  },
+  "ov_t_k5_25_val": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.812191103789127,
+    "p95": 4.0,
+    "max_jobs": 5,
+    "seconds": 5.88
+  },
+  "ov_t_reb_k5_25_mixed_armor_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.251441753171857,
+    "p95": 3.0,
+    "max_jobs": 5,
+    "seconds": 13.56
+  },
+  "ov_t_reb_k5_25_mixed_armor_640": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.1788079470198676,
+    "p95": 2.0,
+    "max_jobs": 4,
+    "seconds": 3.53
+  },
+  "ov_t_reb_k5_25_qdu_damo_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.702970297029703,
+    "p95": 3.0,
+    "max_jobs": 4,
+    "seconds": 7.98
+  },
+  "ov_t_reb_k5_25_val": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 1.812191103789127,
+    "p95": 4.0,
+    "max_jobs": 5,
+    "seconds": 5.58
+  },
+  "ov_u_ctx_k5_1_mixed_armor_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 5.0,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 15.39
+  },
+  "ov_u_ctx_k5_1_mixed_armor_640": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 5.0,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 4.3
+  },
+  "ov_u_ctx_k5_1_qdu_damo_1440": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 5.0,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 8.75
+  },
+  "ov_u_ctx_k5_1_val": {
+    "threshold": 0.01,
+    "local_calls_per_frame": 5.0,
+    "p95": 5.0,
+    "max_jobs": 5,
+    "seconds": 6.55
+  },
+  "ov_v5_0_mixed_armor_1440": {
+    "threshold": 0.001,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 26.89
+  },
+  "ov_v5_0_mixed_armor_640": {
+    "threshold": 0.001,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 10.8
+  },
+  "ov_v5_0_val": {
+    "threshold": 0.001,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 14.59
+  },
+  "ov_v5_25_mixed_armor_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 27.64
+  },
+  "ov_v5_25_mixed_armor_640": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 10.65
+  },
+  "ov_v5_25_qdu_damo_1440": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 14.16
+  },
+  "ov_v5_25_val": {
+    "threshold": 0.25,
+    "local_calls_per_frame": 0.0,
+    "p95": 0.0,
+    "max_jobs": 0,
+    "seconds": 15.27
+  }
+}
