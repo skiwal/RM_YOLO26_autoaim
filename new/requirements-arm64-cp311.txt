@@ -1,0 +1,6 @@
+# Linux aarch64 / glibc 2.31+ / CPython 3.11. Install with --require-hashes.
+numpy==1.24.4 --hash=sha256:222e40d0e2548690405b0b3c7b21d1169117391c2e82c378467ef9ab4c8f0da7
+opencv-python-headless==4.10.0.84 --hash=sha256:46071015ff9ab40fccd8a163da0ee14ce9846349f06c6c8c0f2870856ffa45db
+openvino==2024.6.0 --hash=sha256:ff5f871162299906fb517d5c9ded79f464a0341d8e2d55a037d4f9e38eed8652
+openvino-telemetry==2026.5.1 --hash=sha256:84f5bebf40a70fd442c78fdd7b2c62087cee05594610c538c85917819a6a65cf
+packaging==26.4 --hash=sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2

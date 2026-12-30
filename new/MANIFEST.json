@@ -1,0 +1,30 @@
+{
+  "v5_slim80ft_480x640.xml": {
+    "bytes": 383814,
+    "sha256": "dcdd451dd0ab20b33f68aa20751177e5fcddee23d3a8de1293368b74df9a681f"
+  },
+  "v5_slim80ft_480x640.bin": {
+    "bytes": 2808880,
+    "sha256": "c37bbb583e1a3cfce3b955aa8590af362d7af3282b560afc4170bd5e853f146a"
+  },
+  "search_noaux.onnx": {
+    "bytes": 108505,
+    "sha256": "918cbd0ac3bfd1611ace6cfcffadf8ccdc5ac3b24e3156ace6d09ad748332634"
+  },
+  "point24.onnx": {
+    "bytes": 18140,
+    "sha256": "cba27e417b036d1c6c88887e426b8db7d3ef4e050fe42d5b23155b5bd4ac372f"
+  },
+  "shape_cls.onnx": {
+    "bytes": 346693,
+    "sha256": "320e54b2e8d47ac11273c2b9071607f1cb99fa51e1edc43e8560f5038adca35e"
+  },
+  "c_fine.onnx": {
+    "bytes": 101104,
+    "sha256": "c94fe4e0069a0bdea1ea82f2e2f537339f9570cd02b958dc19dc1a48b60ba5c5"
+  },
+  "quality.npz": {
+    "bytes": 618,
+    "sha256": "705ac41e10b1470767dec392dad94b59b28e3237ed8e7578b7912360e86bb891"
+  }
+}

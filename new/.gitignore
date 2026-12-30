@@ -1,0 +1,6 @@
+/work/
+!/models/search_noaux.onnx
+!/models/point24.onnx
+!/models/shape_cls.onnx
+!/models/c_fine.onnx
+!/models/quality.npz

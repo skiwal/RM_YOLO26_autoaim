@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-30",
+  "platform": "Windows x86_64",
+  "python": "3.11.5",
+  "opencv": "4.10.0",
+  "openvino": "2024.6.0-17404-4c0f47d2335-releases/2024/6",
+  "numpy": "1.24.4",
+  "reference": "2026-12-29 split CPU package",
+  "parity_checked_fields": [
+    "score",
+    "class_id",
+    "bbox",
+    "corners",
+    "local_call_counts",
+    "retry_at_448"
+  ],
+  "parity_mismatches": 0,
+  "samples": [
+    {
+      "profile": "slim",
+      "images": 381,
+      "outputs": 392,
+      "retries": 0
+    },
+    {
+      "profile": "main",
+      "images": 381,
+      "outputs": 392,
+      "retries": 0
+    },
+    {
+      "profile": "omni",
+      "images": 381,
+      "outputs": 404,
+      "retries": 0
+    },
+    {
+      "profile": "omni384",
+      "images": 381,
+      "outputs": 418,
+      "retries": 0
+    },
+    {
+      "profile": "omni448",
+      "images": 381,
+      "outputs": 428,
+      "retries": 0
+    },
+    {
+      "profile": "retry",
+      "images": 381,
+      "outputs": 525,
+      "retries": 121
+    }
+  ],
+  "replay_model_clip_checks": 18,
+  "replay_mismatches": 0,
+  "replay": {
+    "main": {
+      "decoded_frames": 12779,
+      "no_output": 333,
+      "no_red_2": 333,
+      "retries": 0,
+      "detections": 15308,
+      "non_engineer_detections": 4
+    },
+    "omni": {
+      "decoded_frames": 12779,
+      "no_output": 121,
+      "no_red_2": 121,
+      "retries": 0,
+      "detections": 15623,
+      "non_engineer_detections": 111
+    },
+    "retry": {
+      "decoded_frames": 12779,
+      "no_output": 8,
+      "no_red_2": 8,
+      "retries": 121,
+      "detections": 15744,
+      "non_engineer_detections": 111
+    }
+  }
+}
