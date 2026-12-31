@@ -26,6 +26,8 @@ python tools/profile_cpu.py --root "./新装甲板视频素材-无声音" --ffmp
 
 ## 检测和补搜
 
+[技术来源与实现对照](../TECHNICAL_SOURCES.md)记录了 GKD、Navigator 和相关论文在本工程中的应用范围。[5 米分阶段对照](../TECHNICAL_SOURCES.md#补搜实际找回了哪些板)把原始主检测、收紧次候选和追加补搜分开计分。三阶段分别读对 62、57、69 块。下表使用帧级身份命中，不能据此推算第二块板的召回率。
+
 | 分组 | 帧级命中 | 空输出帧 | 异号输出 | 至少两个同号输出的帧 |
 |---|---:|---:|---:|---:|
 | 16 段 | 40,475 / 40,544 | 69 | 3 | 25,547 |
@@ -66,6 +68,6 @@ python tools/profile_cpu.py --root "./新装甲板视频素材-无声音" --ffmp
 | [暗板 69 帧](tail_frames.csv) · [分位数](tail.csv) | 3,600 帧主计时没有触发整帧回退。另取暗板前 20 帧预热，轮换测试 69 帧，A2QGS 整链中位 4.175 ms，回退中位 3.058 ms。 |
 | [主分类训练](training_main.json) · [侧板训练](training_side.json) | 20 段训练视频，主裁片 40×40，侧板 32×32，原模型和训练记录随工程提供。试验网络不加载到主线。 |
 | [A3 训练](tiny/training.json) · [候选级对照](tiny/summary.csv) · [差异](tiny/differences.csv) · [耗时](tiny/timing.csv) · [门槛](tiny/gate_grid.csv) | 24×24 分类器 0.551 MMAC，固定裁片批均 254.73 降至 105.58 µs。5 米 74 个匹配主候选正确数从 62 降到 61，另将一块原先拒识的蓝 4 读成蓝 3，未采用。 |
-| [A4 开发网格](side/development_grid.csv) · [逐帧](side/paired_frames.csv) · [逐板](side/paired_plates.csv) · [汇总](side/paired_summary.csv) · [计时](side/timing.csv) · [读数](side/timing_frames.csv) | S 先看 1.11 倍视野，同号分数 ≥0.95 提前接受，≤0.099 提前拒绝，其余追加 0.89、1.00 倍。多候选保留三尺度。冻结主候选时 1,212 个裁片减至 530，平均节省 14.65 µs/帧。重新运行整链主候选略有差异，1,248 减至 540。 |
+| [A4 开发网格](side/development_grid.csv) · [逐帧](side/paired_frames.csv) · [逐板](side/paired_plates.csv) · [汇总](side/paired_summary.csv) · [计时](side/timing.csv) · [读数](side/timing_frames.csv) | S 先将候选字形横向拉伸至 1.11 倍，同号分数 ≥0.95 提前接受，≤0.099 提前拒绝，其余追加 0.89、1.00 倍。多候选保留三尺度。冻结主候选时 1,212 个裁片减至 530，平均节省 14.65 µs/帧。重新运行整链主候选略有差异，1,248 减至 540。 |
 | [独立 RGB 搜索](independent.csv) | 桌面离线对照，640×368 独立网络在 50 帧未新增正确板，69 帧暗板无输出。未部署，也未重训 320×180 版本。 |
 | [发布扫描自测](smoke/scan.json) · [五组基本短测](smoke/base.csv) · [六组 60 Hz 短测](smoke/short60.csv) | 标量与 SSSE3 在同一步长下一致。步长 2 可能完全跳过单像素细框。桌面短测每组仅 1 秒，验证接口和计数。RK3576、RK3588 的 NEON、功率和热稳态数据仍待[实板测试](../tools/board/README.md)。 |

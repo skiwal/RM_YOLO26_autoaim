@@ -2,7 +2,7 @@
 
 **从 `A2QG` 开始。** 每帧扫描整幅 1280×720 图像，使用色差和轮廓提出候选，透视校正后由局部网络读号。对可靠主板周围的窄板再做一次独立验证。识别器逐帧工作，几何模型用历史观测估计同一辆车的四块板，并输出 100 ms 后的中心位置。识别、补搜与预测均可在 CPU 上运行。
 
-[快速运行](#快速运行) · [验证过程与原始数据](results/README.md) · [原片复测](tests/EVALUATION.md) · [板端部署与计时](tools/board/README.md) · [训练过程](tools/training/README.md) · [旧版工程](../new/)
+[快速运行](#快速运行) · [技术来源与实现对照](TECHNICAL_SOURCES.md) · [验证过程与原始数据](results/README.md) · [原片复测](tests/EVALUATION.md) · [板端部署与计时](tools/board/README.md) · [训练过程](tools/training/README.md) · [旧版工程](../new/)
 
 ![近景红方 3 号的四板回放。左侧图像显示两块实测板与两块估计板，右侧显示朝向，下方列出中心位置。](results/chassis.png)
 
@@ -86,6 +86,12 @@ finally:
 ```
 
 每路视频单独创建实例，切换片段调用 `engine.reset()`。时间步必须大于 0 且不超过 0.2 秒，更大间隔请先重置。`detections` 含 `cls`、`name`、`score`、`q`、`source`。蓝方和红方分别支持 1、3、4、7 号。坐标为 720p 像素，取发光外缘，角点顺序为左上、左下、右下、右上。`model.obs` 为已关联观测，`model.q` 和 `model.current` 为四板当前估计，`model.future` 为四个预测中心。没有轨迹时 `model` 为空。
+
+## 技术来源
+
+默认 A2QG 借鉴 GKD 的局部暗区重搜、Navigator 的稀疏扫描和单目四板建模。QueryDet 和 DeepArUco++ 分别启发了按需细查、定位与读号分工。我们用本地色差、几何算法和自训分类器实现这些步骤。A2QGS 另加按分数调度裁片尺度的选项。
+
+[技术来源与实现对照](TECHNICAL_SOURCES.md)列出了参考论文、对应代码、未采用的方案和 5 米逐板对照。A0 已带补搜，评估补搜收益请看[分阶段结果](TECHNICAL_SOURCES.md#补搜实际找回了哪些板)。
 
 ## 工程结构
 
