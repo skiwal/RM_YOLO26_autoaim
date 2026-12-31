@@ -1,0 +1,39 @@
+{
+  "mode": "A2QGS",
+  "smoke": false,
+  "task": "forecast",
+  "decoder": "ffmpeg_nvdec",
+  "python": "3.11.5",
+  "opencv": "4.10.0",
+  "numpy": "1.24.4",
+  "manifests": {
+    "videos.json": "bb070158dca832ccbabad9f215ec72f812882b3edc411828a7caf71a71f3e6a9",
+    "plates.json": "2af2124e9002a644dadf306b610fbbdc37f1875fe495d7c51c04ce8f5df683d1"
+  },
+  "forecast": [
+    {
+      "version": "A2QGS",
+      "group": "all",
+      "frames": 3600,
+      "slot_changes": 0,
+      "pairs": 5513,
+      "common": 5513,
+      "median_px": 3.63205,
+      "p95_px": 14.20273,
+      "hold_median": 23.01984,
+      "max_delta_px": 0.016377887416883938
+    },
+    {
+      "version": "A2QGS",
+      "group": "emerging",
+      "frames": 3600,
+      "slot_changes": 0,
+      "pairs": 517,
+      "common": 517,
+      "median_px": 11.57696,
+      "p95_px": 24.5438,
+      "hold_median": 19.77007,
+      "max_delta_px": 0.013402763101211291
+    }
+  ]
+}

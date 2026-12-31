@@ -1,0 +1,27 @@
+{
+  "mode": "A2QGS",
+  "smoke": false,
+  "task": "plates",
+  "decoder": "ffmpeg_nvdec",
+  "python": "3.11.5",
+  "opencv": "4.10.0",
+  "numpy": "1.24.4",
+  "manifests": {
+    "videos.json": "bb070158dca832ccbabad9f215ec72f812882b3edc411828a7caf71a71f3e6a9",
+    "plates.json": "2af2124e9002a644dadf306b610fbbdc37f1875fe495d7c51c04ce8f5df683d1"
+  },
+  "plates": {
+    "version": "A2QGS",
+    "frames": 50,
+    "frames_hit": 50,
+    "gt": 76,
+    "correct": 69,
+    "outputs": 70,
+    "unmatched": 1,
+    "misread": 0,
+    "narrow": 19,
+    "narrow_hit": 12,
+    "precision": 0.98571429,
+    "recall": 0.90789474
+  }
+}

@@ -1,0 +1,16 @@
+/work/
+__pycache__/
+*.py[cod]
+*.dll
+*.so
+*.exp
+*.lib
+*.obj
+*.o
+*.pdb
+*.mp4
+*.avi
+*.zip
+*.jsonl
+!/armor/models/digits.onnx
+!/armor/models/side.onnx

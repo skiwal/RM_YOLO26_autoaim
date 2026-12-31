@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "simd_checked": true,
+  "adapter": true,
+  "libraries": {
+    "scalar": {
+      "backend": "portable-scalar",
+      "sha256": "ae26419854d3340d16d22ca08d1b52836c8dc8e38b7939bd3b2e20cf6ba97d9a"
+    },
+    "scan": {
+      "backend": "x86-ssse3",
+      "sha256": "5554da51e9e640060e42aa30bb460af696ff1f5255c5013dffb8b2e7c85afaba"
+    }
+  },
+  "native_image_checks": 368,
+  "adapter_image_checks": 368,
+  "zero_size_checks": 8,
+  "groups": [
+    {
+      "group": "synthetic",
+      "images": 92,
+      "unequal_steps": 16,
+      "only_dense": 532,
+      "only_sparse": 0,
+      "hot_dense": 317773,
+      "hot_sparse": 317241,
+      "first_difference": {
+        "image": "lane_1",
+        "x": 1,
+        "y": 0,
+        "bgr": [
+          42,
+          0,
+          0
+        ],
+        "dense": true,
+        "sparse": false
+      }
+    }
+  ]
+}

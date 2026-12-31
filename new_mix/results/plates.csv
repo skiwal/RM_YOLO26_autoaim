@@ -1,0 +1,7 @@
+version,frames,frames_hit,gt,correct,outputs,unmatched,misread,narrow,narrow_hit,new_vs_A0,lost_vs_A0
+A0,50,50,76,69,70,1,0,19,12,0,0
+A1,50,50,76,69,70,1,0,19,12,0,0
+A2,50,50,76,69,70,1,0,19,12,0,0
+A2QG,50,50,76,69,70,1,0,19,12,0,0
+A2QGS,50,50,76,69,70,1,0,19,12,0,0
+RGB640,50,39,76,41,47,0,6,19,1,0,28

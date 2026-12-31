@@ -1,0 +1,4 @@
+# Match the desktop CPU ABI. Use distribution builds on ARM when needed.
+numpy>=1.24.4,<2
+opencv-python-headless>=4.10,<4.12
+onnxruntime>=1.18.1,<2

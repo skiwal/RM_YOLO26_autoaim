@@ -1,0 +1,9 @@
+clip,frame,board,kind,identity,aspect,anchor,main_match,main_iou,main_best,main_score,main_target,side_match,side_iou,side_best,side_score,side_target,branch,final_source,fixed3_best,fixed3_score,fixed3_target,primary_stage,side_stage,reference
+5B3_1,1625,1,miss,B3,0.3561,0.9923142,1,0.5495,B3,0.48447,0.48447,1,0.6336,B4,0.46838,0.14275,uncertain,hybrid,B4,0.46838,0.14275,under_0.70,different_id_low_score,gt
+5B3_1,2840,1,miss,B3,0.2957,0.9912247,1,0.802,background,0.98425,0.00772,1,0.7562,B4,0.54412,0.28168,uncertain,hybrid,B4,0.54412,0.28168,background,different_id_low_score,gt
+5B4_1,629,1,miss,B4,0.2804,0.9952441,0,0.4526,background,0.94848,0.00787,1,0.6595,B4,0.60829,0.60829,uncertain,hybrid,B4,0.60829,0.60829,background,same_id_low_score,gt
+5B7_1,1778,1,miss,B7,0.3408,0.9938027,0,,,,,1,0.8257,B1,0.61269,0.01978,negative,hybrid,B1,0.56015,0.01788,texture,early_reject,gt
+5B7_2,45,1,miss,B7,0.3494,0.9957402,0,0.4401,background,0.9755,0.01322,1,0.7416,B4,0.68106,0.01353,negative,hybrid,B4,0.74009,0.01055,background,early_reject,gt
+5B7_2,401,1,miss,B7,0.4052,0.9936798,1,0.5006,background,0.98423,0.00359,0,0.4901,B1,0.43867,0.18943,uncertain,hybrid,B1,0.43867,0.18943,background,different_id_low_score,gt
+5R3_1,1593,-1,unmatched,R3,0.2416,0.9932536,,0.6924,background,0.83716,0.10731,,,R3,0.85934,0.85934,uncertain,"hybrid,side",R3,0.85934,0.85934,background,accepted_unmatched,output_box
+5R7_1,1984,1,miss,R7,0.2542,0.9944508,1,0.8668,background,0.99479,0.0025,1,0.5278,R4,0.45637,0.22076,uncertain,hybrid,R4,0.45637,0.22076,background,different_id_low_score,gt

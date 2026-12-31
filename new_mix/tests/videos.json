@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "source": "新装甲板视频素材-无声音",
+  "selection_source": "Navigator-Vision-Algorithm-Team/Armor-Detector-2027 @ 85ca05a35d96cd8d2f800b4462d8783a9a62aba5",
+  "classes": [
+    "B1",
+    "B3",
+    "B4",
+    "B7",
+    "R1",
+    "R3",
+    "R4",
+    "R7"
+  ],
+  "frame_index": "zero based, sequential video decode",
+  "output_size": [
+    1280,
+    720
+  ],
+  "groups": {
+    "all16": [
+      "5R1_1",
+      "5R4_1",
+      "5B3_1",
+      "5B7_1",
+      "2R3_1",
+      "2R7_1",
+      "2B1_1",
+      "2B4_1",
+      "3R1_3",
+      "3R3_2",
+      "3R4_2",
+      "3R7_3",
+      "3B1_2",
+      "3B3_2",
+      "3B4_2",
+      "3B7_4"
+    ],
+    "both9": [
+      "5R1_1",
+      "5R4_1",
+      "5B3_1",
+      "5B7_1",
+      "3R3_2",
+      "3R4_2",
+      "3B1_2",
+      "3B3_2",
+      "3B4_2"
+    ],
+    "far4": [
+      "5R1_1",
+      "5R4_1",
+      "5B3_1",
+      "5B7_1"
+    ]
+  },
+  "window_fps": 60,
+  "delay_frames": 6,
+  "windows": [
+    {
+      "clip": "2R3_1",
+      "start_seconds": 5,
+      "frames": 450
+    },
+    {
+      "clip": "2B4_1",
+      "start_seconds": 9,
+      "frames": 450
+    },
+    {
+      "clip": "2R1_1",
+      "start_seconds": 13,
+      "frames": 450
+    },
+    {
+      "clip": "2B7_1",
+      "start_seconds": 4,
+      "frames": 450
+    },
+    {
+      "clip": "3R3_2",
+      "start_seconds": 7,
+      "frames": 450
+    },
+    {
+      "clip": "3B1_2",
+      "start_seconds": 5,
+      "frames": 450
+    },
+    {
+      "clip": "3R4_2",
+      "start_seconds": 8,
+      "frames": 450
+    },
+    {
+      "clip": "5B3_1",
+      "start_seconds": 19,
+      "frames": 450
+    }
+  ],
+  "videos": [
+    {
+      "clip": "5R1_1",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/红方/1号/1.mp4",
+      "scene": 5,
+      "identity": "R1",
+      "frames": 2920,
+      "fps": 60.00542514802708,
+      "split": "test"
+    },
+    {
+      "clip": "5R3_1",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/红方/3号/1.mp4",
+      "scene": 5,
+      "identity": "R3",
+      "frames": 2962,
+      "fps": 60.00546977611059,
+      "split": "test"
+    },
+    {
+      "clip": "5R4_1",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/红方/4号/1.mp4",
+      "scene": 5,
+      "identity": "R4",
+      "frames": 3086,
+      "fps": 60.00552221915432,
+      "split": "test"
+    },
+    {
+      "clip": "5R7_1",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/红方/7号/1.mp4",
+      "scene": 5,
+      "identity": "R7",
+      "frames": 2111,
+      "fps": 60.00227389005742,
+      "split": "test"
+    },
+    {
+      "clip": "5R7_2",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/红方/7号/2.mp4",
+      "scene": 5,
+      "identity": "R7",
+      "frames": 1117,
+      "fps": 59.99892571305796,
+      "split": "test"
+    },
+    {
+      "clip": "5B1_1",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/蓝方/1号/1.mp4",
+      "scene": 5,
+      "identity": "B1",
+      "frames": 2633,
+      "fps": 60.005469545268085,
+      "split": "test"
+    },
+    {
+      "clip": "5B3_1",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/蓝方/3号/1.mp4",
+      "scene": 5,
+      "identity": "B3",
+      "frames": 3022,
+      "fps": 60.005718612495166,
+      "split": "test"
+    },
+    {
+      "clip": "5B4_1",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/蓝方/4号/1.mp4",
+      "scene": 5,
+      "identity": "B4",
+      "frames": 2665,
+      "fps": 60.00540386376259,
+      "split": "test"
+    },
+    {
+      "clip": "5B7_1",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/蓝方/7号/1.mp4",
+      "scene": 5,
+      "identity": "B7",
+      "frames": 1892,
+      "fps": 60.00253710516301,
+      "split": "test"
+    },
+    {
+      "clip": "5B7_2",
+      "path": "焦距15mm、距离≈5m、相机高度≈60cm平视/蓝方/7号/2.mp4",
+      "scene": 5,
+      "identity": "B7",
+      "frames": 746,
+      "fps": 60.006435006435005,
+      "split": "test"
+    },
+    {
+      "clip": "2R1_1",
+      "path": "焦距24mm、距离≈2m、相机高度≈90cm俯拍/红方/1号/1.mp4",
+      "scene": 2,
+      "identity": "R1",
+      "frames": 3322,
+      "fps": 120.10040905159723,
+      "split": "train"
+    },
+    {
+      "clip": "2R3_1",
+      "path": "焦距24mm、距离≈2m、相机高度≈90cm俯拍/红方/3号/1.mp4",
+      "scene": 2,
+      "identity": "R3",
+      "frames": 3592,
+      "fps": 120.10039572798048,
+      "split": "train"
+    },
+    {
+      "clip": "2R4_1",
+      "path": "焦距24mm、距离≈2m、相机高度≈90cm俯拍/红方/4号/1.mp4",
+      "scene": 2,
+      "identity": "R4",
+      "frames": 3730,
+      "fps": 120.1004593654746,
+      "split": "train"
+    },
+    {
+      "clip": "2R7_1",
+      "path": "焦距24mm、距离≈2m、相机高度≈90cm俯拍/红方/7号/1.mp4",
+      "scene": 2,
+      "identity": "R7",
+      "frames": 3068,
+      "fps": 120.00312915591019,
+      "split": "train"
+    },
+    {
+      "clip": "2B1_1",
+      "path": "焦距24mm、距离≈2m、相机高度≈90cm俯拍/蓝方/1号/1.mp4",
+      "scene": 2,
+      "identity": "B1",
+      "frames": 3328,
+      "fps": 120.1000834028357,
+      "split": "train"
+    },
+    {
+      "clip": "2B3_1",
+      "path": "焦距24mm、距离≈2m、相机高度≈90cm俯拍/蓝方/3号/1.mp4",
+      "scene": 2,
+      "identity": "B3",
+      "frames": 3050,
+      "fps": 120.09986008038159,
+      "split": "train"
+    },
+    {
+      "clip": "2B4_1",
+      "path": "焦距24mm、距离≈2m、相机高度≈90cm俯拍/蓝方/4号/1.mp4",
+      "scene": 2,
+      "identity": "B4",
+      "frames": 3128,
+      "fps": 120.10054453088604,
+      "split": "train"
+    },
+    {
+      "clip": "2B7_1",
+      "path": "焦距24mm、距离≈2m、相机高度≈90cm俯拍/蓝方/7号/1.mp4",
+      "scene": 2,
+      "identity": "B7",
+      "frames": 3106,
+      "fps": 120.10032849936027,
+      "split": "train"
+    },
+    {
+      "clip": "3R1_1",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/1号/1.mp4",
+      "scene": 3,
+      "identity": "R1",
+      "frames": 2624,
+      "fps": 120.10044986813158,
+      "split": "train"
+    },
+    {
+      "clip": "3R1_2",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/1号/2.mp4",
+      "scene": 3,
+      "identity": "R1",
+      "frames": 1996,
+      "fps": 59.9993988036192,
+      "split": "val"
+    },
+    {
+      "clip": "3R1_3",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/1号/3.mp4",
+      "scene": 3,
+      "identity": "R1",
+      "frames": 1449,
+      "fps": 60.074571517807705,
+      "split": "train"
+    },
+    {
+      "clip": "3R3_1",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/3号/1.mp4",
+      "scene": 3,
+      "identity": "R3",
+      "frames": 1772,
+      "fps": 60.074222628710565,
+      "split": "train"
+    },
+    {
+      "clip": "3R3_2",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/3号/2.mp4",
+      "scene": 3,
+      "identity": "R3",
+      "frames": 1533,
+      "fps": 60.07409007151242,
+      "split": "val"
+    },
+    {
+      "clip": "3R4_1",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/4号/1.mp4",
+      "scene": 3,
+      "identity": "R4",
+      "frames": 1394,
+      "fps": 60.07435314487754,
+      "split": "train"
+    },
+    {
+      "clip": "3R4_2",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/4号/2.mp4",
+      "scene": 3,
+      "identity": "R4",
+      "frames": 1523,
+      "fps": 60.07431385903508,
+      "split": "val"
+    },
+    {
+      "clip": "3R7_1",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/7号/1.mp4",
+      "scene": 3,
+      "identity": "R7",
+      "frames": 2424,
+      "fps": 120.00594088816278,
+      "split": "train"
+    },
+    {
+      "clip": "3R7_2",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/7号/2.mp4",
+      "scene": 3,
+      "identity": "R7",
+      "frames": 2247,
+      "fps": 120.00640888698996,
+      "split": "val"
+    },
+    {
+      "clip": "3R7_3",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/红方/7号/3.mp4",
+      "scene": 3,
+      "identity": "R7",
+      "frames": 2336,
+      "fps": 120.00410972978527,
+      "split": "train"
+    },
+    {
+      "clip": "3B1_1",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/1号/1.mp4",
+      "scene": 3,
+      "identity": "B1",
+      "frames": 2563,
+      "fps": 119.9962545062971,
+      "split": "train"
+    },
+    {
+      "clip": "3B1_2",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/1号/2.mp4",
+      "scene": 3,
+      "identity": "B1",
+      "frames": 2896,
+      "fps": 120.10096886240459,
+      "split": "val"
+    },
+    {
+      "clip": "3B3_1",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/3号/1.mp4",
+      "scene": 3,
+      "identity": "B3",
+      "frames": 3428,
+      "fps": 120.11333915238572,
+      "split": "train"
+    },
+    {
+      "clip": "3B3_2",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/3号/2.mp4",
+      "scene": 3,
+      "identity": "B3",
+      "frames": 2692,
+      "fps": 120.11684471670313,
+      "split": "val"
+    },
+    {
+      "clip": "3B4_1",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/4号/1.mp4",
+      "scene": 3,
+      "identity": "B4",
+      "frames": 3444,
+      "fps": 120.10089777319699,
+      "split": "train"
+    },
+    {
+      "clip": "3B4_2",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/4号/2.mp4",
+      "scene": 3,
+      "identity": "B4",
+      "frames": 2726,
+      "fps": 120.10086240192913,
+      "split": "val"
+    },
+    {
+      "clip": "3B7_1",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/7号/1.mp4",
+      "scene": 3,
+      "identity": "B7",
+      "frames": 3005,
+      "fps": 120.00319476059263,
+      "split": "train"
+    },
+    {
+      "clip": "3B7_2",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/7号/2.mp4",
+      "scene": 3,
+      "identity": "B7",
+      "frames": 2150,
+      "fps": 120.00446528242911,
+      "split": "val"
+    },
+    {
+      "clip": "3B7_3",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/7号/3.mp4",
+      "scene": 3,
+      "identity": "B7",
+      "frames": 1844,
+      "fps": 120.00520629962254,
+      "split": "train"
+    },
+    {
+      "clip": "3B7_4",
+      "path": "焦距24mm、距离≈3m、相机高度≈60cm平视/蓝方/7号/4.mp4",
+      "scene": 3,
+      "identity": "B7",
+      "frames": 1353,
+      "fps": 120.01064395955295,
+      "split": "train"
+    }
+  ]
+}

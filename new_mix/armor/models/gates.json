@@ -1,0 +1,15 @@
+{
+ "scale": 2,
+ "high": 0.95,
+ "low": 0.099,
+ "frames": 1010,
+ "total_candidates": 110,
+ "single_candidate": 108,
+ "teachers": 101,
+ "fast": 88,
+ "additional": 20,
+ "scale_views": 154,
+ "loss": 0,
+ "gain": 0,
+ "abs_score_shift": 0.261144
+}

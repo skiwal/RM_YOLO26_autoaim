@@ -1,0 +1,6 @@
+test,frames,observed,modeled,epochs,max_future_px
+120Hz,450,450,450,1,2.3421554779172645e-09
+alternating_dt,450,450,450,1,1.5853843614098513e-09
+gaps_and_reset,120,104,117,2,1.5952004973495762e-09
+many_candidates,35,35,35,1,1.2992522134933245e-09
+no_observations,4,0,0,0,0.0

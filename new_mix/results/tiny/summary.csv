@@ -1,0 +1,7 @@
+part,mode,gate,total,match,match_rejected,match_correct,match_wrong,narrow,narrow_rejected,narrow_correct,narrow_wrong,wide,wide_rejected,wide_correct,wide_wrong,background,background_rejected,background_accepted,stress,stress_rejected,stress_accepted,unknown,unknown_rejected,unknown_accepted,gains,lost
+fresh,A0,0.7,485,74,12,62,0,17,12,5,0,57,0,57,0,0,0,0,200,200,0,211,210,1,0,0
+fresh,A3_070,0.7,485,74,12,61,1,17,12,4,1,57,0,57,0,0,0,0,200,200,0,211,211,0,0,1
+fresh,A3_selected,0.7,485,74,12,61,1,17,12,4,1,57,0,57,0,0,0,0,200,200,0,211,211,0,0,1
+val,A0,0.7,2019,363,0,363,0,59,0,59,0,304,0,304,0,0,0,0,1280,1259,21,376,222,154,0,0
+val,A3_070,0.7,2019,363,0,363,0,59,0,59,0,304,0,304,0,0,0,0,1280,1267,13,376,223,153,0,0
+val,A3_selected,0.7,2019,363,0,363,0,59,0,59,0,304,0,304,0,0,0,0,1280,1267,13,376,223,153,0,0
